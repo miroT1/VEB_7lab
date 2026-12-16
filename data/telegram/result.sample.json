@@ -1,0 +1,4989 @@
+{
+ "name": "ВЯЗЬМА БАРАХОЛКА",
+ "type": "private_supergroup",
+ "id": 1410483399,
+ "messages": [
+  {
+   "id": 41014,
+   "type": "message",
+   "date": "2026-11-01T22:15:28",
+   "date_unixtime": "1793560528",
+   "from": "Vân Lê",
+   "from_id": "user6562306286",
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 166514,
+   "width": 960,
+   "height": 1280,
+   "text": "Кому чай? Могу отдать бесплатно)",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Кому чай? Могу отдать бесплатно)"
+    }
+   ]
+  },
+  {
+   "id": 41015,
+   "type": "message",
+   "date": "2026-11-01T22:18:05",
+   "date_unixtime": "1793560685",
+   "from": "NSR.NUR.USR.NSE",
+   "from_id": "user5357379750",
+   "reply_to_message_id": 41014,
+   "text": "беру, блок?",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "беру, блок?"
+    }
+   ]
+  },
+  {
+   "id": 41016,
+   "type": "message",
+   "date": "2026-11-01T22:18:50",
+   "date_unixtime": "1793560730",
+   "edited": "2026-11-01T22:18:56",
+   "edited_unixtime": "1793560736",
+   "from": "Vân Lê",
+   "from_id": "user6562306286",
+   "text": "Уже забрали",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Уже забрали"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 4,
+      "emoji": "😭",
+      "recent": [
+       {
+        "from": "катерина",
+        "from_id": "user5089966257",
+        "date": "2026-11-03T00:42:22"
+       },
+       {
+        "from": "Кьет Чыонг Туан",
+        "from_id": "user7795892135",
+        "date": "2026-11-02T00:06:42"
+       },
+       {
+        "from": "Алина",
+        "from_id": "user1022946424",
+        "date": "2026-11-01T22:22:18"
+       }
+      ]
+     },
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "🫡"
+     }
+    ]
+  },
+  {
+   "id": 41018,
+   "type": "message",
+   "date": "2026-11-02T00:45:19",
+   "date_unixtime": "1793569519",
+   "edited": "2026-11-02T00:45:58",
+   "edited_unixtime": "1793569558",
+   "from": ".",
+   "from_id": "user7228435246",
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 58584,
+   "width": 590,
+   "height": 1280,
+   "text": "Продается сабака",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Продается сабака"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 8,
+      "emoji": "💩",
+      "recent": [
+       {
+        "from": "Septyq",
+        "from_id": "user480616246",
+        "date": "2026-11-09T09:19:14"
+       },
+       {
+        "from": "Алина",
+        "from_id": "user1022946424",
+        "date": "2026-11-03T07:16:33"
+       }
+      ]
+     },
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "❤",
+      "recent": [
+       {
+        "from": "Као Шонг Хао",
+        "from_id": "user8985797086",
+        "date": "2026-11-04T14:52:41"
+       }
+      ]
+     }
+    ]
+  },
+  {
+   "id": 41019,
+   "type": "message",
+   "date": "2026-11-02T00:49:56",
+   "date_unixtime": "1793569796",
+   "edited": "2026-11-02T00:50:44",
+   "edited_unixtime": "1793569844",
+   "from": "Ильфат",
+   "from_id": "user5285376229",
+   "reply_to_message_id": 41018,
+   "text": "Забронируй, через неделю заберу",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Забронируй, через неделю заберу"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "❤",
+      "recent": [
+       {
+        "from": ".",
+        "from_id": "user7228435246",
+        "date": "2026-11-02T00:50:44"
+       }
+      ]
+     }
+    ]
+  },
+  {
+   "id": 41020,
+   "type": "message",
+   "date": "2026-11-02T11:04:01",
+   "date_unixtime": "1793606641",
+   "edited": "2026-11-02T11:11:46",
+   "edited_unixtime": "1793607106",
+   "from": "Н Круассан",
+   "from_id": "user8955722357",
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 126712,
+   "width": 1600,
+   "height": 1600,
+   "text": [
+    {
+     "type": "bold",
+     "text": "Манго Kong сушеное 500 г — 300 р."
+    },
+    "\n\n",
+    {
+     "type": "bold",
+     "text": "Напишите мне сообщение❤️"
+    }
+   ],
+   "text_entities": [
+    {
+     "type": "bold",
+     "text": "Манго Kong сушеное 500 г — 300 р."
+    },
+    {
+     "type": "plain",
+     "text": "\n\n"
+    },
+    {
+     "type": "bold",
+     "text": "Напишите мне сообщение❤️"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 3,
+      "emoji": "❤‍🔥",
+      "recent": [
+       {
+        "from": "Алина",
+        "from_id": "user1022946424",
+        "date": "2026-11-03T07:16:45"
+       },
+       {
+        "from": "enot",
+        "from_id": "user1101496690",
+        "date": "2026-11-02T20:31:31"
+       }
+      ]
+     },
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "🔥",
+      "recent": [
+       {
+        "from": "Максим",
+        "from_id": "user1089524173",
+        "date": "2026-11-02T12:02:21"
+       }
+      ]
+     },
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "😱"
+     }
+    ]
+  },
+  {
+   "id": 41028,
+   "type": "message",
+   "date": "2026-11-03T13:45:54",
+   "date_unixtime": "1793702754",
+   "edited": "2026-11-05T21:17:51",
+   "edited_unixtime": "1793902671",
+   "from": "platinummmmm",
+   "from_id": "user5123099801",
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 393210,
+   "width": 1280,
+   "height": 1280,
+   "text": "Стеклянная крышка 28см, купил неправильный размер\n\n260₽",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Стеклянная крышка 28см, купил неправильный размер\n\n260₽"
+    }
+   ]
+  },
+  {
+   "id": 41029,
+   "type": "message",
+   "date": "2026-11-03T13:53:38",
+   "date_unixtime": "1793703218",
+   "edited": "2026-11-03T13:56:03",
+   "edited_unixtime": "1793703363",
+   "from": "Mohamed Ellithy",
+   "from_id": "user1003029645",
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 125138,
+   "width": 960,
+   "height": 1280,
+   "text": "Продаю две куртки в хорошем состоянии.\nКоричневая куртка — 3000₽\nБежевая куртка — 3500 ₽\n\nКуртки б/у, состояние хорошее.\nПо цене можно договориться, небольшой торг уместен.\n\nПишите в личные сообщения!",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Продаю две куртки в хорошем состоянии.\nКоричневая куртка — 3000₽\nБежевая куртка — 3500 ₽\n\nКуртки б/у, состояние хорошее.\nПо цене можно договориться, небольшой торг уместен.\n\nПишите в личные сообщения!"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "❤",
+      "recent": [
+       {
+        "from": "Basel",
+        "from_id": "user987634866",
+        "date": "2026-11-03T13:56:03"
+       }
+      ]
+     }
+    ]
+  },
+  {
+   "id": 41030,
+   "type": "message",
+   "date": "2026-11-03T13:53:38",
+   "date_unixtime": "1793703218",
+   "from": "Mohamed Ellithy",
+   "from_id": "user1003029645",
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 104469,
+   "width": 960,
+   "height": 1280,
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 41031,
+   "type": "message",
+   "date": "2026-11-03T13:53:39",
+   "date_unixtime": "1793703219",
+   "from": "Mohamed Ellithy",
+   "from_id": "user1003029645",
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 159546,
+   "width": 960,
+   "height": 1280,
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 41032,
+   "type": "message",
+   "date": "2026-11-03T13:53:39",
+   "date_unixtime": "1793703219",
+   "from": "Mohamed Ellithy",
+   "from_id": "user1003029645",
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 146691,
+   "width": 960,
+   "height": 1280,
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 41033,
+   "type": "message",
+   "date": "2026-11-03T13:53:39",
+   "date_unixtime": "1793703219",
+   "from": "Mohamed Ellithy",
+   "from_id": "user1003029645",
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 114004,
+   "width": 960,
+   "height": 1280,
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 41034,
+   "type": "message",
+   "date": "2026-11-04T14:59:35",
+   "date_unixtime": "1793793575",
+   "from": "Као Шонг Хао",
+   "from_id": "user8985797086",
+   "text": "Кто-нибудь в нашей группе продаёт сушилку для одежды (б/у)?\n\n Is anyone in our group selling a clothes drying rack?",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Кто-нибудь в нашей группе продаёт сушилку для одежды (б/у)?\n\n Is anyone in our group selling a clothes drying rack?"
+    }
+   ]
+  },
+  {
+   "id": 41035,
+   "type": "message",
+   "date": "2026-11-04T16:05:17",
+   "date_unixtime": "1793797517",
+   "edited": "2026-11-04T16:09:10",
+   "edited_unixtime": "1793797750",
+   "from": "Mostafa Abdalla",
+   "from_id": "user5059863853",
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 217938,
+   "width": 1402,
+   "height": 2560,
+   "text": "Холодильник в хорошем состоянии, работает исправно. Морозилка морозит, посторонних запахов и шума нет. Внешне и внутри — аккуратный, без сколов и ржавчины (если есть мелкие царапины \nЦена 5500 руб",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Холодильник в хорошем состоянии, работает исправно. Морозилка морозит, посторонних запахов и шума нет. Внешне и внутри — аккуратный, без сколов и ржавчины (если есть мелкие царапины \nЦена 5500 руб"
+    }
+   ]
+  },
+  {
+   "id": 41037,
+   "type": "message",
+   "date": "2026-11-04T16:07:56",
+   "date_unixtime": "1793797676",
+   "edited": "2026-11-04T16:10:59",
+   "edited_unixtime": "1793797859",
+   "from": "Mostafa Abdalla",
+   "from_id": "user5059863853",
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 292611,
+   "width": 2560,
+   "height": 1920,
+   "text": "1500 руб",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "1500 руб"
+    }
+   ]
+  },
+  {
+   "id": 41038,
+   "type": "message",
+   "date": "2026-11-04T16:10:46",
+   "date_unixtime": "1793797846",
+   "edited": "2026-11-07T20:02:27",
+   "edited_unixtime": "1794070947",
+   "from": "Mostafa Abdalla",
+   "from_id": "user5059863853",
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 107942,
+   "width": 960,
+   "height": 1280,
+   "text": "1000 руб",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "1000 руб"
+    }
+   ]
+  },
+  {
+   "id": 41039,
+   "type": "message",
+   "date": "2026-11-04T16:12:15",
+   "date_unixtime": "1793797935",
+   "from": "Zve1223",
+   "from_id": "user6100697036",
+   "reply_to_message_id": 41034,
+   "text": [
+    {
+     "type": "link",
+     "text": "https://t.me/c/1410483399/41036"
+    }
+   ],
+   "text_entities": [
+    {
+     "type": "link",
+     "text": "https://t.me/c/1410483399/41036"
+    }
+   ]
+  },
+  {
+   "id": 41040,
+   "type": "message",
+   "date": "2026-11-04T16:13:52",
+   "date_unixtime": "1793798032",
+   "from": "Mostafa Abdalla",
+   "from_id": "user5059863853",
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 628426,
+   "width": 1920,
+   "height": 2560,
+   "text": "6500 руб",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "6500 руб"
+    }
+   ]
+  },
+  {
+   "id": 41041,
+   "type": "message",
+   "date": "2026-11-04T16:15:09",
+   "date_unixtime": "1793798109",
+   "from": "Mostafa Abdalla",
+   "from_id": "user5059863853",
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 314628,
+   "width": 1920,
+   "height": 2560,
+   "text": "180 руб",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "180 руб"
+    }
+   ]
+  },
+  {
+   "id": 41042,
+   "type": "message",
+   "date": "2026-11-04T17:39:25",
+   "date_unixtime": "1793803165",
+   "edited": "2026-11-04T17:57:35",
+   "edited_unixtime": "1793804255",
+   "from": "Кирилл",
+   "from_id": "user1094313096",
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 166961,
+   "width": 720,
+   "height": 1280,
+   "text": "",
+   "text_entities": [],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 7,
+      "emoji": "😁",
+      "recent": [
+       {
+        "from": "Максим",
+        "from_id": "user2050481341",
+        "date": "2026-11-09T09:14:39"
+       },
+       {
+        "from": "senya",
+        "from_id": "user5337468897",
+        "date": "2026-11-05T17:36:06"
+       },
+       {
+        "from": "Alexandr NSE",
+        "from_id": "user766661634",
+        "date": "2026-11-04T22:14:08"
+       }
+      ]
+     }
+    ]
+  },
+  {
+   "id": 41043,
+   "type": "message",
+   "date": "2026-11-04T17:39:26",
+   "date_unixtime": "1793803166",
+   "from": "Кирилл",
+   "from_id": "user1094313096",
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 169689,
+   "width": 720,
+   "height": 1280,
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 41044,
+   "type": "message",
+   "date": "2026-11-04T17:39:26",
+   "date_unixtime": "1793803166",
+   "from": "Кирилл",
+   "from_id": "user1094313096",
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 150436,
+   "width": 720,
+   "height": 1280,
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 41045,
+   "type": "message",
+   "date": "2026-11-04T17:39:27",
+   "date_unixtime": "1793803167",
+   "from": "Кирилл",
+   "from_id": "user1094313096",
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 183467,
+   "width": 720,
+   "height": 1280,
+   "text": "Всем привет, 2 дня назад купил электронку на 20к затяжек за 2000, продаю за 1.5к потому что первый раз купил электронку и она меня заебала. Если кто-то сегодня хочет купить, я в общаге буду в районе 12, отвечу тоже +- в это время",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Всем привет, 2 дня назад купил электронку на 20к затяжек за 2000, продаю за 1.5к потому что первый раз купил электронку и она меня заебала. Если кто-то сегодня хочет купить, я в общаге буду в районе 12, отвечу тоже +- в это время"
+    }
+   ]
+  },
+  {
+   "id": 41046,
+   "type": "message",
+   "date": "2026-11-05T01:13:58",
+   "date_unixtime": "1793830438",
+   "edited": "2026-11-05T21:07:25",
+   "edited_unixtime": "1793902045",
+   "from": "Hamza",
+   "from_id": "user5707529890",
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 138572,
+   "width": 720,
+   "height": 1280,
+   "text": "Продаю качественную и теплую зимнюю парку удлиненного кроя. Куртка в отличном состоянии, носил аккуратно: нет никаких деформаций, катышков, дыр или потертостей. Форму держит отлично.  \nРазмер M/L\n2500 rub",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Продаю качественную и теплую зимнюю парку удлиненного кроя. Куртка в отличном состоянии, носил аккуратно: нет никаких деформаций, катышков, дыр или потертостей. Форму держит отлично.  \nРазмер M/L\n2500 rub"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 2,
+      "emoji": "🔥",
+      "recent": [
+       {
+        "from": "Mohamed Ellithy",
+        "from_id": "user1003029645",
+        "date": "2026-11-05T21:36:59"
+       },
+       {
+        "from": "Amr Mohamed",
+        "from_id": "user1391346531",
+        "date": "2026-11-05T12:30:18"
+       }
+      ]
+     },
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "❤",
+      "recent": [
+       {
+        "from": "Бахадыр Артвин",
+        "from_id": "user6362617979",
+        "date": "2026-11-05T14:02:29"
+       }
+      ]
+     },
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "🍓"
+     }
+    ]
+  },
+  {
+   "id": 41047,
+   "type": "message",
+   "date": "2026-11-05T01:13:58",
+   "date_unixtime": "1793830438",
+   "from": "Hamza",
+   "from_id": "user5707529890",
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 122412,
+   "width": 720,
+   "height": 1280,
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 41048,
+   "type": "message",
+   "date": "2026-11-05T01:13:59",
+   "date_unixtime": "1793830439",
+   "from": "Hamza",
+   "from_id": "user5707529890",
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 240686,
+   "width": 1280,
+   "height": 720,
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 41049,
+   "type": "message",
+   "date": "2026-11-05T01:13:59",
+   "date_unixtime": "1793830439",
+   "from": "Hamza",
+   "from_id": "user5707529890",
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 95169,
+   "width": 720,
+   "height": 1280,
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 41052,
+   "type": "message",
+   "date": "2026-11-05T20:55:36",
+   "date_unixtime": "1793901336",
+   "from": "Imeon",
+   "from_id": "user1655953926",
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 185914,
+   "width": 964,
+   "height": 1280,
+   "text": "Продаю роутер, 1000 рублей",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Продаю роутер, 1000 рублей"
+    }
+   ]
+  },
+  {
+   "id": 41053,
+   "type": "message",
+   "date": "2026-11-05T20:55:36",
+   "date_unixtime": "1793901336",
+   "from": "Imeon",
+   "from_id": "user1655953926",
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 161234,
+   "width": 1280,
+   "height": 964,
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 41070,
+   "type": "message",
+   "date": "2026-11-05T22:23:05",
+   "date_unixtime": "1793906585",
+   "from": "Никита",
+   "from_id": "user152435721",
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 134860,
+   "width": 960,
+   "height": 1280,
+   "text": "Продам POD drag s2. Цена: 1500р.",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Продам POD drag s2. Цена: 1500р."
+    }
+   ]
+  },
+  {
+   "id": 41071,
+   "type": "message",
+   "date": "2026-11-05T22:23:05",
+   "date_unixtime": "1793906585",
+   "from": "Никита",
+   "from_id": "user152435721",
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 121776,
+   "width": 960,
+   "height": 1280,
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 41072,
+   "type": "message",
+   "date": "2026-11-06T14:21:09",
+   "date_unixtime": "1793964069",
+   "edited": "2026-11-07T12:54:44",
+   "edited_unixtime": "1794045284",
+   "from": "Faran Ayub",
+   "from_id": "user7280894503",
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 153750,
+   "width": 960,
+   "height": 1280,
+   "text": "Привет! Для всех любителей чтения у меня есть особое предложение: продаю свои книги-бестселлеры (4 книги, как на фото) на английском языке.\n Цена — 4500 рублей.",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Привет! Для всех любителей чтения у меня есть особое предложение: продаю свои книги-бестселлеры (4 книги, как на фото) на английском языке.\n Цена — 4500 рублей."
+    }
+   ]
+  },
+  {
+   "id": 41073,
+   "type": "message",
+   "date": "2026-11-06T14:21:09",
+   "date_unixtime": "1793964069",
+   "from": "Faran Ayub",
+   "from_id": "user7280894503",
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 120686,
+   "width": 960,
+   "height": 1280,
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 41074,
+   "type": "message",
+   "date": "2026-11-06T14:21:10",
+   "date_unixtime": "1793964070",
+   "from": "Faran Ayub",
+   "from_id": "user7280894503",
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 168312,
+   "width": 960,
+   "height": 1280,
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 41075,
+   "type": "message",
+   "date": "2026-11-06T14:21:10",
+   "date_unixtime": "1793964070",
+   "from": "Faran Ayub",
+   "from_id": "user7280894503",
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 150001,
+   "width": 664,
+   "height": 1280,
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 41077,
+   "type": "message",
+   "date": "2026-11-07T12:19:01",
+   "date_unixtime": "1794043141",
+   "edited": "2026-11-07T12:20:21",
+   "edited_unixtime": "1794043221",
+   "from": "киллр",
+   "from_id": "user1044046868",
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 163633,
+   "width": 960,
+   "height": 1280,
+   "text": "продам чайник 249 (рублей)",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "продам чайник 249 (рублей)"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 21,
+      "emoji": "🫡",
+      "recent": [
+       {
+        "from": "luri",
+        "from_id": "user1426025787",
+        "date": "2026-11-22T01:30:09"
+       },
+       {
+        "from": "Telecaster",
+        "from_id": "user1848614987",
+        "date": "2026-11-19T00:00:04"
+       }
+      ]
+     },
+     {
+      "type": "emoji",
+      "count": 9,
+      "emoji": "😨",
+      "recent": [
+       {
+        "from": "Egor",
+        "from_id": "user978234756",
+        "date": "2026-11-29T22:31:13"
+       }
+      ]
+     },
+     {
+      "type": "emoji",
+      "count": 2,
+      "emoji": "❤"
+     }
+    ]
+  },
+  {
+   "id": 41087,
+   "type": "message",
+   "date": "2026-11-08T22:14:31",
+   "date_unixtime": "1794165271",
+   "from": "Hoàng Quốc Thái",
+   "from_id": "user8825519761",
+   "text": "Привет! Ищу iPad — может, кто-то хочет продать или отдать? Напишите в личку.",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Привет! Ищу iPad — может, кто-то хочет продать или отдать? Напишите в личку."
+    }
+   ]
+  },
+  {
+   "id": 41090,
+   "type": "message",
+   "date": "2026-11-09T16:08:00",
+   "date_unixtime": "1794229680",
+   "edited": "2026-11-09T16:15:48",
+   "edited_unixtime": "1794230148",
+   "from": "Никита",
+   "from_id": "user961223566",
+   "text": [
+    {
+     "type": "strikethrough",
+     "text": "Может кто-то нитки с иголкой на час одолжить"
+    }
+   ],
+   "text_entities": [
+    {
+     "type": "strikethrough",
+     "text": "Может кто-то нитки с иголкой на час одолжить"
+    }
+   ]
+  },
+  {
+   "id": 41092,
+   "type": "message",
+   "date": "2026-11-09T22:08:23",
+   "date_unixtime": "1794251303",
+   "edited": "2026-11-09T22:08:44",
+   "edited_unixtime": "1794251324",
+   "from": "Sibusiso .",
+   "from_id": "user6089331165",
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 85352,
+   "width": 960,
+   "height": 1280,
+   "text": "Gender : F\nPrice: 300 rubles \n\nOnly sprayed 1x (basically full)\nOwner: left & forgot it \nReason for sale: I'm a bro",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Gender : F\nPrice: 300 rubles \n\nOnly sprayed 1x (basically full)\nOwner: left & forgot it \nReason for sale: I'm a bro"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 7,
+      "emoji": "😁",
+      "recent": [
+       {
+        "from": "Кьет Чыонг Туан",
+        "from_id": "user7795892135",
+        "date": "2026-11-13T17:19:03"
+       },
+       {
+        "from": "𝔫𝔞𝔱𝔞𝔩𝔦𝔞",
+        "from_id": "user900487428",
+        "date": "2026-11-10T13:57:40"
+       },
+       {
+        "from": "Артур",
+        "from_id": "user1351727883",
+        "date": "2026-11-10T13:26:46"
+       }
+      ]
+     },
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "❤"
+     },
+     {
+      "type": "custom_emoji",
+      "count": 1,
+      "document_id": ""
+     }
+    ]
+  },
+  {
+   "id": 41093,
+   "type": "message",
+   "date": "2026-11-10T11:33:02",
+   "date_unixtime": "1794299582",
+   "edited": "2026-11-10T11:52:23",
+   "edited_unixtime": "1794300743",
+   "from": "Mostafa Abdalla",
+   "from_id": "user5059863853",
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 123064,
+   "width": 960,
+   "height": 1280,
+   "text": "Продаю диван\n Можно спать как одному в сложенном виде, так и вдвоём, если кому надо. Снизу есть отсек под хранение что особенно актуально в рамках общежития",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Продаю диван\n Можно спать как одному в сложенном виде, так и вдвоём, если кому надо. Снизу есть отсек под хранение что особенно актуально в рамках общежития"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 7,
+      "emoji": "🤯",
+      "recent": [
+       {
+        "from": "Катя",
+        "from_id": "user769470632",
+        "date": "2026-11-11T10:39:04"
+       }
+      ]
+     },
+     {
+      "type": "emoji",
+      "count": 6,
+      "emoji": "🔥",
+      "recent": [
+       {
+        "from": "Максим",
+        "from_id": "user1089524173",
+        "date": "2026-11-20T13:21:25"
+       },
+       {
+        "from": "Faromuz",
+        "from_id": "user703211447",
+        "date": "2026-11-11T15:32:45"
+       }
+      ]
+     }
+    ]
+  },
+  {
+   "id": 41094,
+   "type": "message",
+   "date": "2026-11-10T11:33:02",
+   "date_unixtime": "1794299582",
+   "from": "Mostafa Abdalla",
+   "from_id": "user5059863853",
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 133496,
+   "width": 960,
+   "height": 1280,
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 41095,
+   "type": "message",
+   "date": "2026-11-10T11:33:02",
+   "date_unixtime": "1794299582",
+   "from": "Mostafa Abdalla",
+   "from_id": "user5059863853",
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 130924,
+   "width": 960,
+   "height": 1280,
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 41096,
+   "type": "message",
+   "date": "2026-11-10T14:04:12",
+   "date_unixtime": "1794308652",
+   "edited": "2026-11-10T14:04:46",
+   "edited_unixtime": "1794308686",
+   "from": "Mostafa Abdalla",
+   "from_id": "user5059863853",
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 156648,
+   "width": 960,
+   "height": 1280,
+   "text": "подставка для ног \n150 руб",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "подставка для ног \n150 руб"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 6,
+      "emoji": "🤗",
+      "recent": [
+       {
+        "from": "KOT",
+        "from_id": "user1132282776",
+        "date": "2026-11-12T10:29:55"
+       },
+       {
+        "from": "Эрик Галлямов",
+        "from_id": "user1083636187",
+        "date": "2026-11-10T15:01:41"
+       }
+      ]
+     },
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "❤",
+      "recent": [
+       {
+        "from": "Khalil",
+        "from_id": "user5668498051",
+        "date": "2026-11-12T16:20:59"
+       }
+      ]
+     },
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "🤩"
+     },
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "🐳"
+     }
+    ]
+  },
+  {
+   "id": 41097,
+   "type": "message",
+   "date": "2026-11-10T14:24:44",
+   "date_unixtime": "1794309884",
+   "from": "Mostafa Abdalla",
+   "from_id": "user5059863853",
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 170078,
+   "width": 960,
+   "height": 1280,
+   "text": "600 руб",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "600 руб"
+    }
+   ]
+  },
+  {
+   "id": 41098,
+   "type": "message",
+   "date": "2026-11-10T14:25:58",
+   "date_unixtime": "1794309958",
+   "from": "Mostafa Abdalla",
+   "from_id": "user5059863853",
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 133667,
+   "width": 706,
+   "height": 1280,
+   "text": [
+    {
+     "type": "bold",
+     "text": "Стеллаж для вещей "
+    },
+    "1000",
+    {
+     "type": "bold",
+     "text": " руб"
+    }
+   ],
+   "text_entities": [
+    {
+     "type": "bold",
+     "text": "Стеллаж для вещей "
+    },
+    {
+     "type": "plain",
+     "text": "1000"
+    },
+    {
+     "type": "bold",
+     "text": " руб"
+    }
+   ]
+  },
+  {
+   "id": 41099,
+   "type": "message",
+   "date": "2026-11-10T14:47:46",
+   "date_unixtime": "1794311266",
+   "from": "Mostafa Abdalla",
+   "from_id": "user5059863853",
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 157885,
+   "width": 960,
+   "height": 1280,
+   "text": "Средняя обувная полка 150 руб",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Средняя обувная полка 150 руб"
+    }
+   ]
+  },
+  {
+   "id": 41101,
+   "type": "message",
+   "date": "2026-11-11T16:08:13",
+   "date_unixtime": "1794402493",
+   "edited": "2026-11-11T16:51:57",
+   "edited_unixtime": "1794405117",
+   "from": "Tsogzolmaa B",
+   "from_id": "user6363457044",
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 163025,
+   "width": 960,
+   "height": 1280,
+   "text": "продам",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "продам"
+    }
+   ]
+  },
+  {
+   "id": 41102,
+   "type": "message",
+   "date": "2026-11-11T16:08:14",
+   "date_unixtime": "1794402494",
+   "from": "Tsogzolmaa B",
+   "from_id": "user6363457044",
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 189723,
+   "width": 960,
+   "height": 1280,
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 41103,
+   "type": "message",
+   "date": "2026-11-11T16:08:15",
+   "date_unixtime": "1794402495",
+   "from": "Tsogzolmaa B",
+   "from_id": "user6363457044",
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 215749,
+   "width": 960,
+   "height": 1280,
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 41106,
+   "type": "message",
+   "date": "2026-11-11T20:55:49",
+   "date_unixtime": "1794419749",
+   "edited": "2026-11-12T00:59:59",
+   "edited_unixtime": "1794434399",
+   "from": "Александра Платинская<3",
+   "from_id": "user1598782939",
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 189676,
+   "width": 1080,
+   "height": 1352,
+   "text": "есть у кого нибудь такая ручка для алмазной мозаики, чтоб можно было сразу много стразиков брать?\nготова купить рублей за 50",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "есть у кого нибудь такая ручка для алмазной мозаики, чтоб можно было сразу много стразиков брать?\nготова купить рублей за 50"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "🍌",
+      "recent": [
+       {
+        "from": "👾",
+        "from_id": "user1600573284",
+        "date": "2026-11-12T01:00:00"
+       }
+      ]
+     }
+    ]
+  },
+  {
+   "id": 41107,
+   "type": "message",
+   "date": "2026-11-11T22:40:24",
+   "date_unixtime": "1794426024",
+   "edited": "2026-11-11T22:45:03",
+   "edited_unixtime": "1794426303",
+   "from": "Ignat Shaklein",
+   "from_id": "user1107629940",
+   "text": "Продает кто-то raspberry pi 5 8/16gb?",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Продает кто-то raspberry pi 5 8/16gb?"
+    }
+   ]
+  },
+  {
+   "id": 41112,
+   "type": "message",
+   "date": "2026-11-12T00:35:35",
+   "date_unixtime": "1794432935",
+   "from": "Зелд Джурс",
+   "from_id": "user8799351116",
+   "reply_to_message_id": 41101,
+   "text": "сколько, пожалуйста?",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "сколько, пожалуйста?"
+    }
+   ]
+  },
+  {
+   "id": 41113,
+   "type": "message",
+   "date": "2026-11-12T15:30:39",
+   "date_unixtime": "1794486639",
+   "from": "Лонг Нгуен",
+   "from_id": "user1614485985",
+   "reply_to_message_id": 41035,
+   "text": "Не продан?",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Не продан?"
+    }
+   ]
+  },
+  {
+   "id": 41114,
+   "type": "message",
+   "date": "2026-11-12T16:31:09",
+   "date_unixtime": "1794490269",
+   "from": "Kilua",
+   "from_id": "user7117748386",
+   "text": "Куплю iPhone 13 или новее. Если хотите продать свой телефон пишите мне.",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Куплю iPhone 13 или новее. Если хотите продать свой телефон пишите мне."
+    }
+   ]
+  },
+  {
+   "id": 41115,
+   "type": "message",
+   "date": "2026-11-12T21:44:52",
+   "date_unixtime": "1794509092",
+   "from": "PETRYXA",
+   "from_id": "user803311243",
+   "text": "Куплю холодильник",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Куплю холодильник"
+    }
+   ]
+  },
+  {
+   "id": 41116,
+   "type": "message",
+   "date": "2026-11-12T21:48:16",
+   "date_unixtime": "1794509296",
+   "edited": "2026-11-12T21:55:21",
+   "edited_unixtime": "1794509721",
+   "from": "PETRYXA",
+   "from_id": "user803311243",
+   "reply_to_message_id": 41115,
+   "text": "Если кто нибудь знает или продает, отметьте",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Если кто нибудь знает или продает, отметьте"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "😭",
+      "recent": [
+       {
+        "from": "Yaridze🦆",
+        "from_id": "user898758432",
+        "date": "2026-11-12T21:55:21"
+       }
+      ]
+     }
+    ]
+  },
+  {
+   "id": 41117,
+   "type": "message",
+   "date": "2026-11-12T21:56:53",
+   "date_unixtime": "1794509813",
+   "edited": "2026-11-12T22:11:02",
+   "edited_unixtime": "1794510662",
+   "from": "Yaridze🦆",
+   "from_id": "user898758432",
+   "reply_to_message_id": 41116,
+   "text": "а что вы с тем 2001г сделали?",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "а что вы с тем 2001г сделали?"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "😭",
+      "recent": [
+       {
+        "from": "лёша",
+        "from_id": "user1325699310",
+        "date": "2026-11-12T22:11:02"
+       }
+      ]
+     }
+    ]
+  },
+  {
+   "id": 41123,
+   "type": "message",
+   "date": "2026-11-14T00:03:09",
+   "date_unixtime": "1794603789",
+   "from": "Владимир Пахомов",
+   "from_id": "user1283062553",
+   "text": "Привет, у кого-нибудь есть диски CD RW или Blue Ray?",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Привет, у кого-нибудь есть диски CD RW или Blue Ray?"
+    }
+   ]
+  },
+  {
+   "id": 41124,
+   "type": "message",
+   "date": "2026-11-14T16:26:10",
+   "date_unixtime": "1794662770",
+   "edited": "2026-11-14T16:35:41",
+   "edited_unixtime": "1794663341",
+   "from": "yang juniie",
+   "from_id": "user6623026489",
+   "text": "Если вы обладаете опытом проведения крупномасштабного тестирования на проникновение и имеете опыт работы с API-ключами для ИИ и больших моделей, пожалуйста, свяжитесь со мной! Я предложу вам щедрую зарплату!",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Если вы обладаете опытом проведения крупномасштабного тестирования на проникновение и имеете опыт работы с API-ключами для ИИ и больших моделей, пожалуйста, свяжитесь со мной! Я предложу вам щедрую зарплату!"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "😁",
+      "recent": [
+       {
+        "from": "salviacr",
+        "from_id": "user7029594181",
+        "date": "2026-11-14T16:35:41"
+       }
+      ]
+     }
+    ]
+  },
+  {
+   "id": 41125,
+   "type": "message",
+   "date": "2026-11-14T17:06:58",
+   "date_unixtime": "1794665218",
+   "edited": "2026-11-14T20:03:05",
+   "edited_unixtime": "1794675785",
+   "from": "Leonid Lepinskikh",
+   "from_id": "user5171450446",
+   "text": "(не штурм!)",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "(не штурм!)"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 2,
+      "emoji": "⚡",
+      "recent": [
+       {
+        "from": "Артём Зайцев",
+        "from_id": "user943427948",
+        "date": "2026-11-25T08:58:44"
+       },
+       {
+        "from": "Кирилл",
+        "from_id": "user1094313096",
+        "date": "2026-11-14T20:03:05"
+       }
+      ]
+     }
+    ]
+  },
+  {
+   "id": 41126,
+   "type": "message",
+   "date": "2026-11-14T17:08:21",
+   "date_unixtime": "1794665301",
+   "edited": "2026-11-14T17:18:31",
+   "edited_unixtime": "1794665911",
+   "from": "yang juniie",
+   "from_id": "user6623026489",
+   "text": [
+    {
+     "type": "mention_name",
+     "text": "Leonid",
+     "user_id": 5171450446
+    },
+    " Вы хорошо разбираетесь в этих вопросах?"
+   ],
+   "text_entities": [
+    {
+     "type": "mention_name",
+     "text": "Leonid",
+     "user_id": 5171450446
+    },
+    {
+     "type": "plain",
+     "text": " Вы хорошо разбираетесь в этих вопросах?"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 2,
+      "emoji": "🤣",
+      "recent": [
+       {
+        "from": "Эрик Галлямов",
+        "from_id": "user1083636187",
+        "date": "2026-11-14T18:33:56"
+       },
+       {
+        "from": "Zve1223",
+        "from_id": "user6100697036",
+        "date": "2026-11-14T17:18:31"
+       }
+      ]
+     }
+    ]
+  },
+  {
+   "id": 41127,
+   "type": "message",
+   "date": "2026-11-15T14:22:39",
+   "date_unixtime": "1794741759",
+   "edited": "2026-11-15T14:29:21",
+   "edited_unixtime": "1794742161",
+   "from": null,
+   "from_id": "user9065250110",
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 188506,
+   "width": 1047,
+   "height": 1280,
+   "text": "В продаже ёлка заснеженная литая\nВысота 210 см\nЦена 4000 рублей.\nслишком большая елка для нас, будем брать по меньше",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "В продаже ёлка заснеженная литая\nВысота 210 см\nЦена 4000 рублей.\nслишком большая елка для нас, будем брать по меньше"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 4,
+      "emoji": "🤗",
+      "recent": [
+       {
+        "from": "Andrey",
+        "from_id": "user1133194006",
+        "date": "2026-11-27T11:19:52"
+       },
+       {
+        "from": "luri",
+        "from_id": "user1426025787",
+        "date": "2026-11-22T01:29:18"
+       }
+      ]
+     },
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "❤‍🔥",
+      "recent": [
+       {
+        "from": "Gunbilig B",
+        "from_id": "user1019763875",
+        "date": "2026-11-23T21:33:34"
+       }
+      ]
+     }
+    ]
+  },
+  {
+   "id": 41133,
+   "type": "message",
+   "date": "2026-11-16T14:40:51",
+   "date_unixtime": "1794829251",
+   "edited": "2026-11-16T14:42:04",
+   "edited_unixtime": "1794829324",
+   "from": "Vân Lê",
+   "from_id": "user6562306286",
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 171696,
+   "width": 960,
+   "height": 1280,
+   "text": "Продам",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Продам"
+    }
+   ]
+  },
+  {
+   "id": 41134,
+   "type": "message",
+   "date": "2026-11-16T16:00:09",
+   "date_unixtime": "1794834009",
+   "edited": "2026-11-16T16:04:00",
+   "edited_unixtime": "1794834240",
+   "from": "Forniga",
+   "from_id": "user1076426533",
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 228069,
+   "width": 960,
+   "height": 1280,
+   "text": "Gigabyte b450m gaming + ryzen 5 2600 комплектом \n\n6000₽ все работает",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Gigabyte b450m gaming + ryzen 5 2600 комплектом \n\n6000₽ все работает"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 3,
+      "emoji": "😱",
+      "recent": [
+       {
+        "from": "Фам Нгиа 🐣",
+        "from_id": "user5530451925",
+        "date": "2026-11-17T00:39:36"
+       }
+      ]
+     },
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "🍌",
+      "recent": [
+       {
+        "from": "Septyq",
+        "from_id": "user480616246",
+        "date": "2026-11-17T00:09:05"
+       }
+      ]
+     },
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "🍓",
+      "recent": [
+       {
+        "from": "Сергей Окаров",
+        "from_id": "user837002871",
+        "date": "2026-11-17T14:37:08"
+       }
+      ]
+     }
+    ]
+  },
+  {
+   "id": 41135,
+   "type": "message",
+   "date": "2026-11-16T16:00:39",
+   "date_unixtime": "1794834039",
+   "from": "шуша шушная",
+   "from_id": "user635471524",
+   "text": "кто-то пк клуб разобрал или что я понять не могу",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "кто-то пк клуб разобрал или что я понять не могу"
+    }
+   ]
+  },
+  {
+   "id": 41136,
+   "type": "message",
+   "date": "2026-11-16T16:03:45",
+   "date_unixtime": "1794834225",
+   "edited": "2026-11-16T16:04:52",
+   "edited_unixtime": "1794834292",
+   "from": "Forniga",
+   "from_id": "user1076426533",
+   "reply_to_message_id": 41135,
+   "text": "Да, с разных аккаунтов продаем чтобы не вычислили",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Да, с разных аккаунтов продаем чтобы не вычислили"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "custom_emoji",
+      "count": 6,
+      "document_id": "",
+      "recent": [
+       {
+        "from": "Danexa",
+        "from_id": "user987067645",
+        "date": "2026-11-21T19:26:22"
+       },
+       {
+        "from": "Григорий",
+        "from_id": "user2004360571",
+        "date": "2026-11-17T15:52:44"
+       }
+      ]
+     },
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "❤",
+      "recent": [
+       {
+        "from": "Христина Саблина",
+        "from_id": "user7448637897",
+        "date": "2026-11-17T22:37:35"
+       }
+      ]
+     }
+    ]
+  },
+  {
+   "id": 41137,
+   "type": "message",
+   "date": "2026-11-16T16:04:45",
+   "date_unixtime": "1794834285",
+   "edited": "2026-11-16T16:04:55",
+   "edited_unixtime": "1794834295",
+   "from": "Forniga",
+   "from_id": "user1076426533",
+   "reply_to_message_id": 41134,
+   "text": "Ещё есть корпус для компа за 1000₽ если вдруг кому нужно будет",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Ещё есть корпус для компа за 1000₽ если вдруг кому нужно будет"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "custom_emoji",
+      "count": 1,
+      "document_id": "",
+      "recent": [
+       {
+        "from": "enot",
+        "from_id": "user1101496690",
+        "date": "2026-11-16T16:04:55"
+       }
+      ]
+     }
+    ]
+  },
+  {
+   "id": 41140,
+   "type": "message",
+   "date": "2026-11-17T19:54:16",
+   "date_unixtime": "1794934456",
+   "from": "Petr",
+   "from_id": "user855141632",
+   "text": "У кого можно распечатать пару листков?",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "У кого можно распечатать пару листков?"
+    }
+   ]
+  },
+  {
+   "id": 41141,
+   "type": "message",
+   "date": "2026-11-17T20:22:00",
+   "date_unixtime": "1794936120",
+   "edited": "2026-11-18T02:00:10",
+   "edited_unixtime": "1794956410",
+   "from": "Dmitriy Vedin",
+   "from_id": "user1072051456",
+   "reply_to_message_id": 41140,
+   "text": "Могу распечатать",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Могу распечатать"
+    }
+   ]
+  },
+  {
+   "id": 41142,
+   "type": "message",
+   "date": "2026-11-18T01:12:28",
+   "date_unixtime": "1794953548",
+   "edited": "2026-11-18T01:12:43",
+   "edited_unixtime": "1794953563",
+   "from": "киллр",
+   "from_id": "user1044046868",
+   "reply_to_message_id": 41077,
+   "text": "вдруг кто хотел купить, но спешу огорчить, что ПРОДАНО!!!!!",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "вдруг кто хотел купить, но спешу огорчить, что ПРОДАНО!!!!!"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 11,
+      "emoji": "😭",
+      "recent": [
+       {
+        "from": "KOT",
+        "from_id": "user1132282776",
+        "date": "2026-12-06T02:28:58"
+       },
+       {
+        "from": "luri",
+        "from_id": "user1426025787",
+        "date": "2026-11-22T01:28:59"
+       },
+       {
+        "from": "Эрик Галлямов",
+        "from_id": "user1083636187",
+        "date": "2026-11-20T16:31:07"
+       }
+      ]
+     },
+     {
+      "type": "emoji",
+      "count": 3,
+      "emoji": "🔥"
+     }
+    ]
+  },
+  {
+   "id": 41145,
+   "type": "message",
+   "date": "2026-11-18T02:17:24",
+   "date_unixtime": "1794957444",
+   "edited": "2026-11-18T22:46:52",
+   "edited_unixtime": "1795031212",
+   "from": "Катя",
+   "from_id": "user769470632",
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 909410,
+   "width": 1920,
+   "height": 2560,
+   "text": [
+    "пиджак - 1000 р\nрубашка - 500 р\n",
+    {
+     "type": "strikethrough",
+     "text": "платье в клетку - 500 р"
+    },
+    "\nбрюки - 500 р\nплатье вечернее - 1000 р\n",
+    {
+     "type": "strikethrough",
+     "text": "красная кофта - 500 р"
+    }
+   ],
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "пиджак - 1000 р\nрубашка - 500 р\n"
+    },
+    {
+     "type": "strikethrough",
+     "text": "платье в клетку - 500 р"
+    },
+    {
+     "type": "plain",
+     "text": "\nбрюки - 500 р\nплатье вечернее - 1000 р\n"
+    },
+    {
+     "type": "strikethrough",
+     "text": "красная кофта - 500 р"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "❤",
+      "recent": [
+       {
+        "from": "Н Круассан",
+        "from_id": "user8955722357",
+        "date": "2026-11-18T03:52:20"
+       }
+      ]
+     }
+    ]
+  },
+  {
+   "id": 41146,
+   "type": "message",
+   "date": "2026-11-18T02:17:24",
+   "date_unixtime": "1794957444",
+   "from": "Катя",
+   "from_id": "user769470632",
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 997046,
+   "width": 1920,
+   "height": 2560,
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 41147,
+   "type": "message",
+   "date": "2026-11-18T02:17:24",
+   "date_unixtime": "1794957444",
+   "from": "Катя",
+   "from_id": "user769470632",
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 1110828,
+   "width": 1920,
+   "height": 2560,
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 41148,
+   "type": "message",
+   "date": "2026-11-18T02:17:25",
+   "date_unixtime": "1794957445",
+   "from": "Катя",
+   "from_id": "user769470632",
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 465390,
+   "width": 1920,
+   "height": 2560,
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 41149,
+   "type": "message",
+   "date": "2026-11-18T02:17:25",
+   "date_unixtime": "1794957445",
+   "from": "Катя",
+   "from_id": "user769470632",
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 578257,
+   "width": 1920,
+   "height": 2560,
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 41150,
+   "type": "message",
+   "date": "2026-11-18T02:17:25",
+   "date_unixtime": "1794957445",
+   "from": "Катя",
+   "from_id": "user769470632",
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 830351,
+   "width": 1920,
+   "height": 2560,
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 41151,
+   "type": "message",
+   "date": "2026-11-18T13:55:37",
+   "date_unixtime": "1794999337",
+   "edited": "2026-11-18T13:58:06",
+   "edited_unixtime": "1794999486",
+   "from": "Шашанк",
+   "from_id": "user8980258424",
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 590048,
+   "width": 1441,
+   "height": 2560,
+   "text": "Продам Подставка для ноутбука , напиши в лс для цена",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Продам Подставка для ноутбука , напиши в лс для цена"
+    }
+   ]
+  },
+  {
+   "id": 41163,
+   "type": "message",
+   "date": "2026-11-20T15:54:42",
+   "date_unixtime": "1795179282",
+   "edited": "2026-11-20T16:17:34",
+   "edited_unixtime": "1795180654",
+   "from": "☠️",
+   "from_id": "user7574141523",
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 130853,
+   "width": 578,
+   "height": 1280,
+   "text": "Гайс, там девка просила юсдт по хорошему курсу, короче это скам. В гс просил пройти проверку на чистоту крипты по этой ссылке внутри траста. А там сервис, который сегодня зарегали)",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Гайс, там девка просила юсдт по хорошему курсу, короче это скам. В гс просил пройти проверку на чистоту крипты по этой ссылке внутри траста. А там сервис, который сегодня зарегали)"
+    }
+   ]
+  },
+  {
+   "id": 41164,
+   "type": "message",
+   "date": "2026-11-20T15:54:42",
+   "date_unixtime": "1795179282",
+   "from": "☠️",
+   "from_id": "user7574141523",
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 128454,
+   "width": 578,
+   "height": 1280,
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 41166,
+   "type": "message",
+   "date": "2026-11-20T15:54:43",
+   "date_unixtime": "1795179283",
+   "from": "☠️",
+   "from_id": "user7574141523",
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 131032,
+   "width": 578,
+   "height": 1280,
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 41167,
+   "type": "message",
+   "date": "2026-11-20T15:54:43",
+   "date_unixtime": "1795179283",
+   "from": "☠️",
+   "from_id": "user7574141523",
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 124021,
+   "width": 578,
+   "height": 1280,
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 41168,
+   "type": "message",
+   "date": "2026-11-20T15:54:44",
+   "date_unixtime": "1795179284",
+   "from": "☠️",
+   "from_id": "user7574141523",
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 132857,
+   "width": 578,
+   "height": 1280,
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 41170,
+   "type": "message",
+   "date": "2026-11-20T15:54:44",
+   "date_unixtime": "1795179284",
+   "from": "☠️",
+   "from_id": "user7574141523",
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 120127,
+   "width": 578,
+   "height": 1280,
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 41171,
+   "type": "message",
+   "date": "2026-11-20T15:54:45",
+   "date_unixtime": "1795179285",
+   "from": "☠️",
+   "from_id": "user7574141523",
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 98003,
+   "width": 578,
+   "height": 1280,
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 41172,
+   "type": "message",
+   "date": "2026-11-20T15:56:06",
+   "date_unixtime": "1795179366",
+   "edited": "2026-11-20T15:56:18",
+   "edited_unixtime": "1795179378",
+   "from": "☠️",
+   "from_id": "user7574141523",
+   "text": "Короче кто тоже ей писал не ведитесь ещкере",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Короче кто тоже ей писал не ведитесь ещкере"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 16,
+      "emoji": "💋",
+      "recent": [
+       {
+        "from": "Telecaster",
+        "from_id": "user1848614987",
+        "date": "2026-11-23T12:44:06"
+       },
+       {
+        "from": "luri",
+        "from_id": "user1426025787",
+        "date": "2026-11-22T01:28:18"
+       },
+       {
+        "from": "Forniga",
+        "from_id": "user1076426533",
+        "date": "2026-11-21T18:53:34"
+       }
+      ]
+     },
+     {
+      "type": "emoji",
+      "count": 4,
+      "emoji": "👍"
+     }
+    ]
+  },
+  {
+   "id": 41173,
+   "type": "message",
+   "date": "2026-11-20T15:58:54",
+   "date_unixtime": "1795179534",
+   "edited": "2026-11-20T15:59:24",
+   "edited_unixtime": "1795179564",
+   "from": "Хабибула Абдуллахи",
+   "from_id": "user8247984020",
+   "reply_to_message_id": 41163,
+   "text": "How tf this lady got into this group in the first place? 😢",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "How tf this lady got into this group in the first place? 😢"
+    }
+   ]
+  },
+  {
+   "id": 41174,
+   "type": "message",
+   "date": "2026-11-21T09:38:48",
+   "date_unixtime": "1795243128",
+   "from": "Alamin ☃️",
+   "from_id": "user5425981498",
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 199662,
+   "width": 960,
+   "height": 1280,
+   "text": "У кого-нибудь есть эта книга на продажу?",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "У кого-нибудь есть эта книга на продажу?"
+    }
+   ]
+  },
+  {
+   "id": 41175,
+   "type": "message",
+   "date": "2026-11-21T10:41:53",
+   "date_unixtime": "1795246913",
+   "from": "Armstrong Temwani🥷",
+   "from_id": "user6427108600",
+   "text": "Всем привет Кто-нибудь продаёт холодильник? , я куплю .",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Всем привет Кто-нибудь продаёт холодильник? , я куплю ."
+    }
+   ]
+  },
+  {
+   "id": 41177,
+   "type": "message",
+   "date": "2026-11-21T12:23:23",
+   "date_unixtime": "1795253003",
+   "from": "Катя",
+   "from_id": "user769470632",
+   "forwarded_from": "Катя",
+   "forwarded_from_id": "user769470632",
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 615582,
+   "width": 1920,
+   "height": 2560,
+   "text": "Наушники fifine h6\n1000 р",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Наушники fifine h6\n1000 р"
+    }
+   ]
+  },
+  {
+   "id": 41179,
+   "type": "message",
+   "date": "2026-11-21T18:14:54",
+   "date_unixtime": "1795274094",
+   "edited": "2026-11-21T18:25:34",
+   "edited_unixtime": "1795274734",
+   "from": "Vân Lê",
+   "from_id": "user6562306286",
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 311842,
+   "width": 960,
+   "height": 1280,
+   "text": "Продам массажную ванночку для ног : 888р, гибкий держатель для телефона с креплением-прищепкой: 0р",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Продам массажную ванночку для ног : 888р, гибкий держатель для телефона с креплением-прищепкой: 0р"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 2,
+      "emoji": "😱",
+      "recent": [
+       {
+        "from": "Куанг Минь",
+        "from_id": "user1644993320",
+        "date": "2026-11-21T19:06:04"
+       },
+       {
+        "from": "Нам Нгуен",
+        "from_id": "user6401377092",
+        "date": "2026-11-21T18:23:12"
+       }
+      ]
+     }
+    ]
+  },
+  {
+   "id": 41180,
+   "type": "message",
+   "date": "2026-11-21T18:14:55",
+   "date_unixtime": "1795274095",
+   "from": "Vân Lê",
+   "from_id": "user6562306286",
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 189241,
+   "width": 960,
+   "height": 1280,
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 41182,
+   "type": "message",
+   "date": "2026-11-22T01:20:12",
+   "date_unixtime": "1795299612",
+   "edited": "2026-11-26T08:39:01",
+   "edited_unixtime": "1795671541",
+   "from": "Oleg Haitsyn",
+   "from_id": "user615517064",
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 185332,
+   "width": 1280,
+   "height": 960,
+   "text": [
+    "IPad Air M1 64Gb - 32 000р\n",
+    {
+     "type": "spoiler",
+     "text": "Магнитная клавиатура - 3000р "
+    },
+    "\nСтилус Baseus - 900р"
+   ],
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "IPad Air M1 64Gb - 32 000р\n"
+    },
+    {
+     "type": "spoiler",
+     "text": "Магнитная клавиатура - 3000р "
+    },
+    {
+     "type": "plain",
+     "text": "\nСтилус Baseus - 900р"
+    }
+   ]
+  },
+  {
+   "id": 41183,
+   "type": "message",
+   "date": "2026-11-22T01:20:12",
+   "date_unixtime": "1795299612",
+   "from": "Oleg Haitsyn",
+   "from_id": "user615517064",
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 131836,
+   "width": 1280,
+   "height": 960,
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 41184,
+   "type": "message",
+   "date": "2026-11-22T01:20:12",
+   "date_unixtime": "1795299612",
+   "from": "Oleg Haitsyn",
+   "from_id": "user615517064",
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 93753,
+   "width": 960,
+   "height": 1280,
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 41185,
+   "type": "message",
+   "date": "2026-11-22T01:26:17",
+   "date_unixtime": "1795299977",
+   "edited": "2026-11-22T01:26:28",
+   "edited_unixtime": "1795299988",
+   "from": "Forniga",
+   "from_id": "user1076426533",
+   "reply_to_message_id": 41182,
+   "text": "О, буквально 5 минут назад на Авито видел😅",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "О, буквально 5 минут назад на Авито видел😅"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "❤",
+      "recent": [
+       {
+        "from": "Oleg Haitsyn",
+        "from_id": "user615517064",
+        "date": "2026-11-22T01:34:53"
+       }
+      ]
+     },
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "🥰",
+      "recent": [
+       {
+        "from": "𝔫𝔞𝔱𝔞𝔩𝔦𝔞",
+        "from_id": "user900487428",
+        "date": "2026-11-22T01:26:28"
+       }
+      ]
+     }
+    ]
+  },
+  {
+   "id": 41186,
+   "type": "message",
+   "date": "2026-11-22T03:24:32",
+   "date_unixtime": "1795307072",
+   "edited": "2026-11-22T05:02:21",
+   "edited_unixtime": "1795312941",
+   "from": "ЦиЯнистый Калий",
+   "from_id": "user271522432",
+   "reply_to_message_id": 41185,
+   "text": "Для своих скидку сделали, надеюсь?)",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Для своих скидку сделали, надеюсь?)"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "🤷‍♂",
+      "recent": [
+       {
+        "from": "Forniga",
+        "from_id": "user1076426533",
+        "date": "2026-11-22T05:02:21"
+       }
+      ]
+     }
+    ]
+  },
+  {
+   "id": 41187,
+   "type": "message",
+   "date": "2026-11-22T13:59:40",
+   "date_unixtime": "1795345180",
+   "edited": "2026-11-24T18:18:37",
+   "edited_unixtime": "1795533517",
+   "from": "Oleg Haitsyn",
+   "from_id": "user615517064",
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 136981,
+   "width": 960,
+   "height": 1280,
+   "text": "Монитор xiaomi - 7000р",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Монитор xiaomi - 7000р"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "🤗",
+      "recent": [
+       {
+        "from": "Yaridze🦆",
+        "from_id": "user898758432",
+        "date": "2026-11-24T18:18:37"
+       }
+      ]
+     }
+    ]
+  },
+  {
+   "id": 41188,
+   "type": "message",
+   "date": "2026-11-22T13:59:41",
+   "date_unixtime": "1795345181",
+   "from": "Oleg Haitsyn",
+   "from_id": "user615517064",
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 79095,
+   "width": 1280,
+   "height": 960,
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 41189,
+   "type": "message",
+   "date": "2026-11-22T14:01:50",
+   "date_unixtime": "1795345310",
+   "edited": "2026-11-22T15:14:22",
+   "edited_unixtime": "1795349662",
+   "from": "Владимир Климушкин",
+   "from_id": "user5814850268",
+   "reply_to_message_id": 41187,
+   "text": "Бро, если он рабочий, плачу 500р за то что подключу свой комп к твоему монитору и проверю работает у меня компек или нет. Пиши в лс, монитор чисто для теста нужен",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Бро, если он рабочий, плачу 500р за то что подключу свой комп к твоему монитору и проверю работает у меня компек или нет. Пиши в лс, монитор чисто для теста нужен"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 2,
+      "emoji": "🤨",
+      "recent": [
+       {
+        "from": "Telecaster",
+        "from_id": "user1848614987",
+        "date": "2026-11-23T12:45:58"
+       },
+       {
+        "from": "Zve1223",
+        "from_id": "user6100697036",
+        "date": "2026-11-22T15:14:22"
+       }
+      ]
+     }
+    ]
+  },
+  {
+   "id": 41190,
+   "type": "message",
+   "date": "2026-11-22T17:00:34",
+   "date_unixtime": "1795356034",
+   "edited": "2026-11-22T17:00:52",
+   "edited_unixtime": "1795356052",
+   "from": "Santiago Angel",
+   "from_id": "user7642406297",
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 100428,
+   "width": 960,
+   "height": 1280,
+   "text": "iPad Air M2 128 gb, Pencil and box, 50k",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "iPad Air M2 128 gb, Pencil and box, 50k"
+    }
+   ]
+  },
+  {
+   "id": 41191,
+   "type": "message",
+   "date": "2026-11-22T17:00:34",
+   "date_unixtime": "1795356034",
+   "from": "Santiago Angel",
+   "from_id": "user7642406297",
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 68839,
+   "width": 1280,
+   "height": 960,
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 41192,
+   "type": "message",
+   "date": "2026-11-22T17:00:35",
+   "date_unixtime": "1795356035",
+   "from": "Santiago Angel",
+   "from_id": "user7642406297",
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 95608,
+   "width": 1280,
+   "height": 960,
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 41193,
+   "type": "message",
+   "date": "2026-11-22T18:48:11",
+   "date_unixtime": "1795362491",
+   "from": "Вадим Кузнецов",
+   "from_id": "user5770777902",
+   "text": "Ищу человека, который сможет разгладить мне куртку своим отпаривателем. Готов за небольшую плату. Могу прийти сегодня в любое время",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Ищу человека, который сможет разгладить мне куртку своим отпаривателем. Готов за небольшую плату. Могу прийти сегодня в любое время"
+    }
+   ]
+  },
+  {
+   "id": 41194,
+   "type": "message",
+   "date": "2026-11-22T18:49:10",
+   "date_unixtime": "1795362550",
+   "from": "Zve1223",
+   "from_id": "user6100697036",
+   "reply_to_message_id": 41193,
+   "text": "Могу отпариватель за шоколадку одолжить",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Могу отпариватель за шоколадку одолжить"
+    }
+   ]
+  },
+  {
+   "id": 41195,
+   "type": "message",
+   "date": "2026-11-22T19:01:03",
+   "date_unixtime": "1795363263",
+   "from": "Вадим Кузнецов",
+   "from_id": "user5770777902",
+   "reply_to_message_id": 41194,
+   "text": "Я не умею им пользоваться. Могу с курткой к тебе прийти",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Я не умею им пользоваться. Могу с курткой к тебе прийти"
+    }
+   ]
+  },
+  {
+   "id": 41196,
+   "type": "message",
+   "date": "2026-11-22T20:00:46",
+   "date_unixtime": "1795366846",
+   "from": "Вадим Кузнецов",
+   "from_id": "user5770777902",
+   "reply_to_message_id": 41194,
+   "text": "Могу поделиться тортом, вместо шоколадки",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Могу поделиться тортом, вместо шоколадки"
+    }
+   ]
+  },
+  {
+   "id": 41197,
+   "type": "message",
+   "date": "2026-11-22T20:38:10",
+   "date_unixtime": "1795369090",
+   "edited": "2026-11-22T22:21:39",
+   "edited_unixtime": "1795375299",
+   "from": "senya",
+   "from_id": "user5337468897",
+   "reply_to_message_id": 41193,
+   "text": "так отпариватели в прачке в свободном пользовании, если до завтрашнего утра терпит",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "так отпариватели в прачке в свободном пользовании, если до завтрашнего утра терпит"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 4,
+      "emoji": "👍",
+      "recent": [
+       {
+        "from": "enot",
+        "from_id": "user1101496690",
+        "date": "2026-11-22T22:14:11"
+       },
+       {
+        "from": "luri",
+        "from_id": "user1426025787",
+        "date": "2026-11-22T20:51:49"
+       }
+      ]
+     },
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "🤗",
+      "recent": [
+       {
+        "from": "Yaridze🦆",
+        "from_id": "user898758432",
+        "date": "2026-11-24T18:18:33"
+       }
+      ]
+     }
+    ]
+  },
+  {
+   "id": 41199,
+   "type": "message",
+   "date": "2026-11-24T16:58:33",
+   "date_unixtime": "1795528713",
+   "edited": "2026-11-24T16:59:13",
+   "edited_unixtime": "1795528753",
+   "from": "505",
+   "from_id": "user1051677051",
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 99549,
+   "width": 960,
+   "height": 1280,
+   "text": "всем привет, продаю холодильник за 4500",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "всем привет, продаю холодильник за 4500"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 2,
+      "emoji": "❤",
+      "recent": [
+       {
+        "from": "Paul Alonso SL",
+        "from_id": "user6531917090",
+        "date": "2026-11-24T22:39:07"
+       },
+       {
+        "from": "Шашанк",
+        "from_id": "user8980258424",
+        "date": "2026-11-24T19:21:37"
+       }
+      ]
+     },
+     {
+      "type": "emoji",
+      "count": 2,
+      "emoji": "🌭",
+      "recent": [
+       {
+        "from": "Ibrahim Hammami",
+        "from_id": "user7713711980",
+        "date": "2026-11-25T00:21:36"
+       }
+      ]
+     },
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "🔥"
+     },
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "🤔"
+     }
+    ]
+  },
+  {
+   "id": 41200,
+   "type": "message",
+   "date": "2026-11-24T16:58:33",
+   "date_unixtime": "1795528713",
+   "from": "505",
+   "from_id": "user1051677051",
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 109787,
+   "width": 960,
+   "height": 1280,
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 41201,
+   "type": "message",
+   "date": "2026-11-24T16:58:34",
+   "date_unixtime": "1795528714",
+   "from": "505",
+   "from_id": "user1051677051",
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 103019,
+   "width": 960,
+   "height": 1280,
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 41202,
+   "type": "message",
+   "date": "2026-11-24T16:58:34",
+   "date_unixtime": "1795528714",
+   "from": "505",
+   "from_id": "user1051677051",
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 117725,
+   "width": 960,
+   "height": 1280,
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 41203,
+   "type": "message",
+   "date": "2026-11-24T18:37:36",
+   "date_unixtime": "1795534656",
+   "from": "Руслан Дмитриевич",
+   "from_id": "user1365293154",
+   "text": "Ищу мертвую душу (М), готов доплачивать, писать в лс",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Ищу мертвую душу (М), готов доплачивать, писать в лс"
+    }
+   ]
+  },
+  {
+   "id": 41205,
+   "type": "message",
+   "date": "2026-11-25T00:33:32",
+   "date_unixtime": "1795556012",
+   "from": "Alex",
+   "from_id": "user5345834689",
+   "text": "Продам 1 билет на концерт флады на танцпол, по цене догоримся",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Продам 1 билет на концерт флады на танцпол, по цене догоримся"
+    }
+   ]
+  },
+  {
+   "id": 41206,
+   "type": "message",
+   "date": "2026-11-25T00:48:39",
+   "date_unixtime": "1795556919",
+   "edited": "2026-11-25T00:50:56",
+   "edited_unixtime": "1795557056",
+   "from": "Abo omar",
+   "from_id": "user1533487399",
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 33138,
+   "width": 800,
+   "height": 800,
+   "text": "🖨 Продаю МФУ Canon PIXMA TS3440 (принтер + сканер + копир) — 5000 ₽\n\nЦветное струйное МФУ, компактное, подойдёт для общежития: можно печатать конспекты и сканировать документы прямо в комнате.\n\nВозможности:\n• Печать, копирование, сканирование (A4)\n• Wi-Fi: печать с телефона и ноутбука (Canon PRINT, AirPrint, Mopria)\n• Картриджи PG-445 (чёрный) / CL-446 (цветной), есть XL-версии\n\nСостояние: работает исправно, внешне в хорошем состоянии. Проверка при встрече.\n⚠️ Продаю без картриджей — нужно купить свои.\n\nПо вопросам пишите в личку.",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "🖨 Продаю МФУ Canon PIXMA TS3440 (принтер + сканер + копир) — 5000 ₽\n\nЦветное струйное МФУ, компактное, подойдёт для общежития: можно печатать конспекты и сканировать документы прямо в комнате.\n\nВозможности:\n• Печать, копирование, сканирование (A4)\n• Wi-Fi: печать с телефона и ноутбука (Canon PRINT, AirPrint, Mopria)\n• Картриджи PG-445 (чёрный) / CL-446 (цветной), есть XL-версии\n\nСостояние: работает исправно, внешне в хорошем состоянии. Проверка при встрече.\n⚠️ Продаю без картриджей — нужно купить свои.\n\nПо вопросам пишите в личку."
+    }
+   ]
+  },
+  {
+   "id": 41207,
+   "type": "message",
+   "date": "2026-11-25T00:48:39",
+   "date_unixtime": "1795556919",
+   "from": "Abo omar",
+   "from_id": "user1533487399",
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 1043408,
+   "width": 2560,
+   "height": 1920,
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 41208,
+   "type": "message",
+   "date": "2026-11-25T00:48:40",
+   "date_unixtime": "1795556920",
+   "from": "Abo omar",
+   "from_id": "user1533487399",
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 743302,
+   "width": 1920,
+   "height": 2560,
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 41209,
+   "type": "message",
+   "date": "2026-11-25T01:05:25",
+   "date_unixtime": "1795557925",
+   "edited": "2026-11-25T01:06:20",
+   "edited_unixtime": "1795557980",
+   "from": "Zve1223",
+   "from_id": "user6100697036",
+   "text": [
+    "^^^\nВ DNS такой стоит 7 799 рублей\nНо там в комплекте 2 картриджа, каждый ~900 рублей\nВыгода — 1k рублей \n\n",
+    {
+     "type": "text_link",
+     "text": "Думайте, подписаться.",
+     "href": "https://www.dns-shop.ru/product/10c1e03a50e9ed20/mfu-strujnoe-canon-pixma-ts3440/"
+    }
+   ],
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "^^^\nВ DNS такой стоит 7 799 рублей\nНо там в комплекте 2 картриджа, каждый ~900 рублей\nВыгода — 1k рублей \n\n"
+    },
+    {
+     "type": "text_link",
+     "text": "Думайте, подписаться.",
+     "href": "https://www.dns-shop.ru/product/10c1e03a50e9ed20/mfu-strujnoe-canon-pixma-ts3440/"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 5,
+      "emoji": "❤",
+      "recent": [
+       {
+        "from": "Marco",
+        "from_id": "user5162445525",
+        "date": "2026-11-25T13:03:11"
+       },
+       {
+        "from": "ЦиЯнистый Калий",
+        "from_id": "user271522432",
+        "date": "2026-11-25T01:57:15"
+       }
+      ]
+     },
+     {
+      "type": "emoji",
+      "count": 2,
+      "emoji": "🤗",
+      "recent": [
+       {
+        "from": "𝔫𝔞𝔱𝔞𝔩𝔦𝔞",
+        "from_id": "user900487428",
+        "date": "2026-11-25T02:42:23"
+       }
+      ]
+     },
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "❤‍🔥"
+     }
+    ]
+  },
+  {
+   "id": 41210,
+   "type": "message",
+   "date": "2026-11-25T13:50:39",
+   "date_unixtime": "1795603839",
+   "edited": "2026-11-25T13:50:49",
+   "edited_unixtime": "1795603849",
+   "from": "Ильфат",
+   "from_id": "user5285376229",
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 204967,
+   "width": 1920,
+   "height": 1080,
+   "text": "Фильтры аквафор новые(нашему кувшину просто по размеру не подошли)\n500 рублей",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Фильтры аквафор новые(нашему кувшину просто по размеру не подошли)\n500 рублей"
+    }
+   ]
+  },
+  {
+   "id": 41211,
+   "type": "message",
+   "date": "2026-11-25T19:54:43",
+   "date_unixtime": "1795625683",
+   "edited": "2026-11-25T19:54:56",
+   "edited_unixtime": "1795625696",
+   "from": "Мария",
+   "from_id": "user1804536755",
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 835871,
+   "width": 1920,
+   "height": 2560,
+   "text": [
+    "Продам фен стайлер brayer — 2000 рублей\n\nМодель BR3132\nКруглая термощётка (не вращается) 38мм\nКруглая термощётка (вращается в двух направлениях) 50мм\nРасчёска \nКонцентратор\n2 скорости + холодный воздух\n1200W\nВращающийся шнур 1,8 метров, забор воздуха около шнура.\nПетля для подвешивания\n\nПользовалась полгода, продаю в связи с переездом, состояние не изменилось с момента покупки.\n\nНа вб: BRAYER Фен щетка с Вращением насадки 50мм\n",
+    {
+     "type": "link",
+     "text": "https://www.wildberries.ru/catalog/9390240/detail.aspx?size=31235297"
+    }
+   ],
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Продам фен стайлер brayer — 2000 рублей\n\nМодель BR3132\nКруглая термощётка (не вращается) 38мм\nКруглая термощётка (вращается в двух направлениях) 50мм\nРасчёска \nКонцентратор\n2 скорости + холодный воздух\n1200W\nВращающийся шнур 1,8 метров, забор воздуха около шнура.\nПетля для подвешивания\n\nПользовалась полгода, продаю в связи с переездом, состояние не изменилось с момента покупки.\n\nНа вб: BRAYER Фен щетка с Вращением насадки 50мм\n"
+    },
+    {
+     "type": "link",
+     "text": "https://www.wildberries.ru/catalog/9390240/detail.aspx?size=31235297"
+    }
+   ]
+  },
+  {
+   "id": 41214,
+   "type": "message",
+   "date": "2026-11-25T20:37:54",
+   "date_unixtime": "1795628274",
+   "edited": "2026-11-26T00:27:04",
+   "edited_unixtime": "1795642024",
+   "from": "Мария",
+   "from_id": "user1804536755",
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 64841,
+   "width": 1206,
+   "height": 1587,
+   "text": "Продам вечернее платье —  1800 рублей\n\nНадето 1 раз на бал. Продаю, потому что некуда надеть. Длина на рост 160! На wb продавалось на рост 180, для себя обрезала в ателье.\nНа параметры 80-60-90\nПримерная длина: \nот плеча до талии 38\nот плеча до низа 134\nот талии до низа 95",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Продам вечернее платье —  1800 рублей\n\nНадето 1 раз на бал. Продаю, потому что некуда надеть. Длина на рост 160! На wb продавалось на рост 180, для себя обрезала в ателье.\nНа параметры 80-60-90\nПримерная длина: \nот плеча до талии 38\nот плеча до низа 134\nот талии до низа 95"
+    }
+   ]
+  },
+  {
+   "id": 41215,
+   "type": "message",
+   "date": "2026-11-26T14:29:24",
+   "date_unixtime": "1795692564",
+   "from": "Зулми",
+   "from_id": "user6942623619",
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 152665,
+   "width": 960,
+   "height": 1280,
+   "text": "Всем привет, Продаю:\n- подставка под монитор - 1000р\n- настенная полка - 800р",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Всем привет, Продаю:\n- подставка под монитор - 1000р\n- настенная полка - 800р"
+    }
+   ]
+  },
+  {
+   "id": 41216,
+   "type": "message",
+   "date": "2026-11-26T14:29:25",
+   "date_unixtime": "1795692565",
+   "from": "Зулми",
+   "from_id": "user6942623619",
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 193625,
+   "width": 960,
+   "height": 1280,
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 41217,
+   "type": "message",
+   "date": "2026-11-26T14:29:25",
+   "date_unixtime": "1795692565",
+   "from": "Зулми",
+   "from_id": "user6942623619",
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 216367,
+   "width": 960,
+   "height": 1280,
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 41218,
+   "type": "message",
+   "date": "2026-11-26T14:29:26",
+   "date_unixtime": "1795692566",
+   "from": "Зулми",
+   "from_id": "user6942623619",
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 244740,
+   "width": 960,
+   "height": 1280,
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 41219,
+   "type": "message",
+   "date": "2026-11-27T08:05:19",
+   "date_unixtime": "1795755919",
+   "from": "Н Круассан",
+   "from_id": "user8955722357",
+   "text": "Куплю новый iPhone 17 Pro Max. Срочно, готов купить сегодня!",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Куплю новый iPhone 17 Pro Max. Срочно, готов купить сегодня!"
+    }
+   ]
+  },
+  {
+   "id": 41220,
+   "type": "message",
+   "date": "2026-11-27T11:10:02",
+   "date_unixtime": "1795767002",
+   "edited": "2026-11-27T11:10:49",
+   "edited_unixtime": "1795767049",
+   "from": "Виктория",
+   "from_id": "user8763676362",
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 182949,
+   "width": 591,
+   "height": 1140,
+   "text": "Продаю новую искусственную, полностью литую ёлку. Высота - 2.1 м., диаметр нижнего яруса- 145 см. \nУпакована в коробку. Стоимость- 4500\nСлишком высокая для нас, нужна поменьше",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Продаю новую искусственную, полностью литую ёлку. Высота - 2.1 м., диаметр нижнего яруса- 145 см. \nУпакована в коробку. Стоимость- 4500\nСлишком высокая для нас, нужна поменьше"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 6,
+      "emoji": "💊",
+      "recent": [
+       {
+        "from": "Николай",
+        "from_id": "user361168098",
+        "date": "2026-11-28T16:15:06"
+       },
+       {
+        "from": "enot",
+        "from_id": "user1101496690",
+        "date": "2026-11-27T14:28:15"
+       }
+      ]
+     },
+     {
+      "type": "emoji",
+      "count": 2,
+      "emoji": "❤",
+      "recent": [
+       {
+        "from": "Варя",
+        "from_id": "user1098891146",
+        "date": "2026-11-27T11:41:34"
+       }
+      ]
+     }
+    ]
+  },
+  {
+   "id": 41221,
+   "type": "message",
+   "date": "2026-11-27T11:10:02",
+   "date_unixtime": "1795767002",
+   "from": "Виктория",
+   "from_id": "user8763676362",
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 185076,
+   "width": 591,
+   "height": 1280,
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 41222,
+   "type": "message",
+   "date": "2026-11-27T11:10:02",
+   "date_unixtime": "1795767002",
+   "from": "Виктория",
+   "from_id": "user8763676362",
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 256899,
+   "width": 591,
+   "height": 1280,
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 41223,
+   "type": "message",
+   "date": "2026-11-27T17:15:57",
+   "date_unixtime": "1795788957",
+   "edited": "2026-11-27T17:54:50",
+   "edited_unixtime": "1795791290",
+   "from": "Sofia [¡Mierda!] Spivak",
+   "from_id": "user506612402",
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 95430,
+   "width": 960,
+   "height": 1280,
+   "text": [
+    "Продаю одежду\n\nВсё по 500₽\n\n•Халат оверсайз\n•",
+    {
+     "type": "strikethrough",
+     "text": "Футболка Uniqlo размер m"
+    },
+    "\n•Майка befree размер m (не носила совсем)\n•",
+    {
+     "type": "strikethrough",
+     "text": "Кардиган оверсайз"
+    },
+    "\n•Жилетка оверсайз\n•Джинсы модель balloon, размер eur 40, но по факту они больше, на бедра 108 свободные. Рост 170\n•Топ размер m, молочного цвета, хлопок 35%\n•Ремень/портупея"
+   ],
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Продаю одежду\n\nВсё по 500₽\n\n•Халат оверсайз\n•"
+    },
+    {
+     "type": "strikethrough",
+     "text": "Футболка Uniqlo размер m"
+    },
+    {
+     "type": "plain",
+     "text": "\n•Майка befree размер m (не носила совсем)\n•"
+    },
+    {
+     "type": "strikethrough",
+     "text": "Кардиган оверсайз"
+    },
+    {
+     "type": "plain",
+     "text": "\n•Жилетка оверсайз\n•Джинсы модель balloon, размер eur 40, но по факту они больше, на бедра 108 свободные. Рост 170\n•Топ размер m, молочного цвета, хлопок 35%\n•Ремень/портупея"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "❤",
+      "recent": [
+       {
+        "from": "Севиль Платонова",
+        "from_id": "user1127486304",
+        "date": "2026-11-27T17:54:50"
+       }
+      ]
+     }
+    ]
+  },
+  {
+   "id": 41224,
+   "type": "message",
+   "date": "2026-11-27T17:15:57",
+   "date_unixtime": "1795788957",
+   "from": "Sofia [¡Mierda!] Spivak",
+   "from_id": "user506612402",
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 113510,
+   "width": 960,
+   "height": 1280,
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 41225,
+   "type": "message",
+   "date": "2026-11-27T17:15:58",
+   "date_unixtime": "1795788958",
+   "from": "Sofia [¡Mierda!] Spivak",
+   "from_id": "user506612402",
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 117196,
+   "width": 960,
+   "height": 1280,
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 41226,
+   "type": "message",
+   "date": "2026-11-27T17:15:58",
+   "date_unixtime": "1795788958",
+   "from": "Sofia [¡Mierda!] Spivak",
+   "from_id": "user506612402",
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 130278,
+   "width": 960,
+   "height": 1280,
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 41227,
+   "type": "message",
+   "date": "2026-11-27T17:15:58",
+   "date_unixtime": "1795788958",
+   "from": "Sofia [¡Mierda!] Spivak",
+   "from_id": "user506612402",
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 149912,
+   "width": 960,
+   "height": 1280,
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 41228,
+   "type": "message",
+   "date": "2026-11-27T17:15:59",
+   "date_unixtime": "1795788959",
+   "from": "Sofia [¡Mierda!] Spivak",
+   "from_id": "user506612402",
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 151790,
+   "width": 960,
+   "height": 1280,
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 41229,
+   "type": "message",
+   "date": "2026-11-27T17:15:59",
+   "date_unixtime": "1795788959",
+   "from": "Sofia [¡Mierda!] Spivak",
+   "from_id": "user506612402",
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 204291,
+   "width": 960,
+   "height": 1280,
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 41230,
+   "type": "message",
+   "date": "2026-11-27T17:15:59",
+   "date_unixtime": "1795788959",
+   "from": "Sofia [¡Mierda!] Spivak",
+   "from_id": "user506612402",
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 127291,
+   "width": 960,
+   "height": 1280,
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 41231,
+   "type": "message",
+   "date": "2026-11-27T17:16:00",
+   "date_unixtime": "1795788960",
+   "from": "Sofia [¡Mierda!] Spivak",
+   "from_id": "user506612402",
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 134377,
+   "width": 960,
+   "height": 1280,
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 41233,
+   "type": "message",
+   "date": "2026-11-28T14:52:44",
+   "date_unixtime": "1795866764",
+   "edited": "2026-11-29T01:49:25",
+   "edited_unixtime": "1795906165",
+   "from": "Елизавета",
+   "from_id": "user8898913555",
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 256899,
+   "width": 591,
+   "height": 1280,
+   "text": "Продаю новую искусственную, полностью литую ёлку. Высота - 2.1 м.\nУпакована в коробку. Стоимость- 4500\nСлишком высокая для нас, нужна поменьше",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Продаю новую искусственную, полностью литую ёлку. Высота - 2.1 м.\nУпакована в коробку. Стоимость- 4500\nСлишком высокая для нас, нужна поменьше"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "❤",
+      "recent": [
+       {
+        "from": "Н Круассан",
+        "from_id": "user8955722357",
+        "date": "2026-11-29T01:49:25"
+       }
+      ]
+     }
+    ]
+  },
+  {
+   "id": 41234,
+   "type": "message",
+   "date": "2026-11-28T14:52:45",
+   "date_unixtime": "1795866765",
+   "from": "Елизавета",
+   "from_id": "user8898913555",
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 182949,
+   "width": 591,
+   "height": 1140,
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 41235,
+   "type": "message",
+   "date": "2026-11-28T14:52:45",
+   "date_unixtime": "1795866765",
+   "from": "Елизавета",
+   "from_id": "user8898913555",
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 185076,
+   "width": 591,
+   "height": 1280,
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 41237,
+   "type": "message",
+   "date": "2026-11-28T22:32:34",
+   "date_unixtime": "1795894354",
+   "edited": "2026-11-30T08:46:23",
+   "edited_unixtime": "1796017583",
+   "from": "Stepan",
+   "from_id": "user586980941",
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 431385,
+   "width": 1920,
+   "height": 2560,
+   "text": "Продаю кресло \n\nОно находится не в общаге \nАдрес Тосина 6\n\nОбивка из кожзама облезает (на удобство пользования не влияет)\nЕсть царапины на подлокотниках\n\nТехническое состояние идеальное\nСкрипов, хрустов и т.д. нет \nВсе механизмы работают отлично\n\nКресло в собранном состоянии\n\n1000р\n\nUPD: продано",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Продаю кресло \n\nОно находится не в общаге \nАдрес Тосина 6\n\nОбивка из кожзама облезает (на удобство пользования не влияет)\nЕсть царапины на подлокотниках\n\nТехническое состояние идеальное\nСкрипов, хрустов и т.д. нет \nВсе механизмы работают отлично\n\nКресло в собранном состоянии\n\n1000р\n\nUPD: продано"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 4,
+      "emoji": "🔥",
+      "recent": [
+       {
+        "from": "Фам Нгиа 🐣",
+        "from_id": "user5530451925",
+        "date": "2026-11-30T22:40:41"
+       },
+       {
+        "from": "Yohan",
+        "from_id": "user5194969995",
+        "date": "2026-11-29T00:21:56"
+       }
+      ]
+     },
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "🤯",
+      "recent": [
+       {
+        "from": "Alexey",
+        "from_id": "user388513015",
+        "date": "2026-11-30T01:03:41"
+       }
+      ]
+     }
+    ]
+  },
+  {
+   "id": 41238,
+   "type": "message",
+   "date": "2026-11-28T22:32:35",
+   "date_unixtime": "1795894355",
+   "from": "Stepan",
+   "from_id": "user586980941",
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 400267,
+   "width": 1920,
+   "height": 2560,
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 41239,
+   "type": "message",
+   "date": "2026-11-28T22:32:35",
+   "date_unixtime": "1795894355",
+   "from": "Stepan",
+   "from_id": "user586980941",
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 436023,
+   "width": 1920,
+   "height": 2560,
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 41240,
+   "type": "message",
+   "date": "2026-11-28T22:32:35",
+   "date_unixtime": "1795894355",
+   "from": "Stepan",
+   "from_id": "user586980941",
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 500718,
+   "width": 1920,
+   "height": 2560,
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 41241,
+   "type": "message",
+   "date": "2026-11-28T22:32:36",
+   "date_unixtime": "1795894356",
+   "from": "Stepan",
+   "from_id": "user586980941",
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 580301,
+   "width": 1920,
+   "height": 2560,
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 41245,
+   "type": "message",
+   "date": "2026-11-29T21:19:43",
+   "date_unixtime": "1795976383",
+   "edited": "2026-11-29T21:25:06",
+   "edited_unixtime": "1795976706",
+   "from": "Руслан Дмитриевич",
+   "from_id": "user1365293154",
+   "text": "Куплю любую абсолютно новую игру в hobbygames для вас на 800 ₽ дешевле ценника, надо добить круглую сумму для акции, писать в лс, желательная цена самой игры где-то тысяч 5",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Куплю любую абсолютно новую игру в hobbygames для вас на 800 ₽ дешевле ценника, надо добить круглую сумму для акции, писать в лс, желательная цена самой игры где-то тысяч 5"
+    }
+   ]
+  },
+  {
+   "id": 41246,
+   "type": "message",
+   "date": "2026-11-29T21:21:22",
+   "date_unixtime": "1795976482",
+   "from": "Руслан Дмитриевич",
+   "from_id": "user1365293154",
+   "reply_to_message_id": 41245,
+   "text": "Минут 20 ещё актуально",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Минут 20 ещё актуально"
+    }
+   ]
+  },
+  {
+   "id": 41247,
+   "type": "message",
+   "date": "2026-11-30T08:37:44",
+   "date_unixtime": "1796017064",
+   "from": "Н Круассан",
+   "from_id": "user8955722357",
+   "text": "Кто-нибудь продаёт картины с алмазной мозаикой?",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Кто-нибудь продаёт картины с алмазной мозаикой?"
+    }
+   ]
+  },
+  {
+   "id": 41248,
+   "type": "message",
+   "date": "2026-11-30T14:56:58",
+   "date_unixtime": "1796039818",
+   "edited": "2026-11-30T15:23:26",
+   "edited_unixtime": "1796041406",
+   "from": "vsnp",
+   "from_id": "user1962670207",
+   "text": "кто-то продает картины со снеговиками?",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "кто-то продает картины со снеговиками?"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 2,
+      "emoji": "❤",
+      "recent": [
+       {
+        "from": "Макс",
+        "from_id": "user926570970",
+        "date": "2026-12-01T11:53:27"
+       }
+      ]
+     },
+     {
+      "type": "emoji",
+      "count": 2,
+      "emoji": "🕊",
+      "recent": [
+       {
+        "from": "senya",
+        "from_id": "user5337468897",
+        "date": "2026-12-01T16:03:44"
+       },
+       {
+        "from": "Septyq",
+        "from_id": "user480616246",
+        "date": "2026-12-01T07:50:27"
+       }
+      ]
+     }
+    ]
+  },
+  {
+   "id": 41249,
+   "type": "message",
+   "date": "2026-12-01T21:16:00",
+   "date_unixtime": "1796148960",
+   "edited": "2026-12-01T21:35:58",
+   "edited_unixtime": "1796150158",
+   "from": "Marco",
+   "from_id": "user5162445525",
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 67373,
+   "width": 576,
+   "height": 1280,
+   "text": "Кто-нибудь рядом со станцией метро Владимирская. Там есть бесплатная еда. Я ошибся с заказом :p но поторопитесь\n\n!!КТО-ТО УЖЕ ЭТО ЗАБРАЛ!!",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Кто-нибудь рядом со станцией метро Владимирская. Там есть бесплатная еда. Я ошибся с заказом :p но поторопитесь\n\n!!КТО-ТО УЖЕ ЭТО ЗАБРАЛ!!"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 12,
+      "emoji": "😭",
+      "recent": [
+       {
+        "from": "Michael Oladoye",
+        "from_id": "user6102454706",
+        "date": "2026-12-03T14:26:04"
+       },
+       {
+        "from": "Telecaster",
+        "from_id": "user1848614987",
+        "date": "2026-12-02T20:23:39"
+       },
+       {
+        "from": "Kirill",
+        "from_id": "user415915089",
+        "date": "2026-12-02T07:19:08"
+       }
+      ]
+     },
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "❤‍🔥"
+     },
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "🤗"
+     }
+    ]
+  },
+  {
+   "id": 41250,
+   "type": "message",
+   "date": "2026-12-01T21:19:23",
+   "date_unixtime": "1796149163",
+   "edited": "2026-12-01T21:21:50",
+   "edited_unixtime": "1796149310",
+   "from": "Маркос",
+   "from_id": "user8203304247",
+   "text": "Я тоже однажды ошибся, в итоге заказ никто не забрал, и мне сделали возврат)",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Я тоже однажды ошибся, в итоге заказ никто не забрал, и мне сделали возврат)"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 6,
+      "emoji": "👍",
+      "recent": [
+       {
+        "from": "Danexa",
+        "from_id": "user987067645",
+        "date": "2026-12-02T00:57:19"
+       },
+       {
+        "from": "xc",
+        "from_id": "user655821444",
+        "date": "2026-12-01T21:32:49"
+       }
+      ]
+     },
+     {
+      "type": "emoji",
+      "count": 2,
+      "emoji": "🤯",
+      "recent": [
+       {
+        "from": "Michael Oladoye",
+        "from_id": "user6102454706",
+        "date": "2026-12-03T14:26:37"
+       }
+      ]
+     }
+    ]
+  },
+  {
+   "id": 41251,
+   "type": "message",
+   "date": "2026-12-01T21:31:59",
+   "date_unixtime": "1796149919",
+   "edited": "2026-12-01T21:32:22",
+   "edited_unixtime": "1796149942",
+   "from": "Marco",
+   "from_id": "user5162445525",
+   "reply_to_message_id": 41249,
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 61119,
+   "width": 576,
+   "height": 1280,
+   "text": "",
+   "text_entities": [],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 19,
+      "emoji": "😁",
+      "recent": [
+       {
+        "from": "Karim Nursafin",
+        "from_id": "user821513780",
+        "date": "2026-12-07T02:36:29"
+       },
+       {
+        "from": "Egor",
+        "from_id": "user978234756",
+        "date": "2026-12-03T15:07:19"
+       }
+      ]
+     },
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "🔥",
+      "recent": [
+       {
+        "from": "Дэйвид",
+        "from_id": "user8523574421",
+        "date": "2026-12-03T16:22:04"
+       }
+      ]
+     }
+    ]
+  },
+  {
+   "id": 41252,
+   "type": "message",
+   "date": "2026-12-02T00:40:11",
+   "date_unixtime": "1796161211",
+   "edited": "2026-12-02T00:43:14",
+   "edited_unixtime": "1796161394",
+   "from": "Malek fikri",
+   "from_id": "user877021629",
+   "text": "Ребята у которых есть холодильник для продажи",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Ребята у которых есть холодильник для продажи"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "⚡",
+      "recent": [
+       {
+        "from": "миша",
+        "from_id": "user1010608135",
+        "date": "2026-12-02T00:49:36"
+       }
+      ]
+     },
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "🤯",
+      "recent": [
+       {
+        "from": "Zve1223",
+        "from_id": "user6100697036",
+        "date": "2026-12-02T00:43:14"
+       }
+      ]
+     }
+    ]
+  },
+  {
+   "id": 41253,
+   "type": "message",
+   "date": "2026-12-02T17:19:35",
+   "date_unixtime": "1796221175",
+   "edited": "2026-12-02T17:22:11",
+   "edited_unixtime": "1796221331",
+   "from": "Костя",
+   "from_id": "user1607916043",
+   "text": "Готов купить или арендовать на день наручные часы, желательно цифровые, но с обычным циферблатом тоже подойдут",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Готов купить или арендовать на день наручные часы, желательно цифровые, но с обычным циферблатом тоже подойдут"
+    }
+   ]
+  },
+  {
+   "id": 41254,
+   "type": "message",
+   "date": "2026-12-03T12:45:12",
+   "date_unixtime": "1796291112",
+   "edited": "2026-12-03T12:59:41",
+   "edited_unixtime": "1796291981",
+   "from": "Илья",
+   "from_id": "user5771337426",
+   "text": "Ребят, у кого-нибудь есть ненужная пара тапок? Хотелось бы их забрать",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Ребят, у кого-нибудь есть ненужная пара тапок? Хотелось бы их забрать"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 2,
+      "emoji": "💊",
+      "recent": [
+       {
+        "from": "Zve1223",
+        "from_id": "user6100697036",
+        "date": "2026-12-03T13:59:13"
+       },
+       {
+        "from": "Septyq",
+        "from_id": "user480616246",
+        "date": "2026-12-03T12:59:41"
+       }
+      ]
+     }
+    ]
+  },
+  {
+   "id": 41255,
+   "type": "message",
+   "date": "2026-12-03T13:47:43",
+   "date_unixtime": "1796294863",
+   "edited": "2026-12-03T22:00:35",
+   "edited_unixtime": "1796324435",
+   "from": "Denchik",
+   "from_id": "user1364765400",
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 66039,
+   "width": 960,
+   "height": 1280,
+   "text": [
+    {
+     "type": "strikethrough",
+     "text": "Новый стоит ~8k рублей\nПродам за 3к\n\n"
+    },
+    {
+     "type": "link",
+     "text": "https://www.dns-shop.ru/product/f3103c0e1b163330/monitor-aoc-215-i2281fwh-ips-1920x1080-50m1-4ms-178gor178ver-d-sub-hdmi/"
+    },
+    {
+     "type": "strikethrough",
+     "text": "\n\nМодель: AOC I2281FWH  \nДиагональ: 21,5″  \nМатрица: IPS  \nРазрешение: Full HD (1920×1080)  \nВремя отклика: 4 мс  \nУглы обзора: 178°  \nРазъёмы: HDMI, VGA (D-Sub)"
+    }
+   ],
+   "text_entities": [
+    {
+     "type": "strikethrough",
+     "text": "Новый стоит ~8k рублей\nПродам за 3к\n\n"
+    },
+    {
+     "type": "link",
+     "text": "https://www.dns-shop.ru/product/f3103c0e1b163330/monitor-aoc-215-i2281fwh-ips-1920x1080-50m1-4ms-178gor178ver-d-sub-hdmi/"
+    },
+    {
+     "type": "strikethrough",
+     "text": "\n\nМодель: AOC I2281FWH  \nДиагональ: 21,5″  \nМатрица: IPS  \nРазрешение: Full HD (1920×1080)  \nВремя отклика: 4 мс  \nУглы обзора: 178°  \nРазъёмы: HDMI, VGA (D-Sub)"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "👍",
+      "recent": [
+       {
+        "from": "Zve1223",
+        "from_id": "user6100697036",
+        "date": "2026-12-03T13:50:48"
+       }
+      ]
+     }
+    ]
+  },
+  {
+   "id": 41256,
+   "type": "message",
+   "date": "2026-12-03T13:51:57",
+   "date_unixtime": "1796295117",
+   "edited": "2026-12-03T13:57:24",
+   "edited_unixtime": "1796295444",
+   "from": "Zve1223",
+   "from_id": "user6100697036",
+   "text": [
+    "Вы хотя бы чуть-чуть расписывайте, не ленитесь\n\nНовый стоит ~8k рублей\n\n",
+    {
+     "type": "link",
+     "text": "https://www.dns-shop.ru/product/f3103c0e1b163330/monitor-aoc-215-i2281fwh-ips-1920x1080-50m1-4ms-178gor178ver-d-sub-hdmi/"
+    },
+    "\n\nМодель: AOC I2281FWH  \nДиагональ: 21,5″  \nМатрица: IPS  \nРазрешение: Full HD (1920×1080)  \nВремя отклика: 4 мс  \nУглы обзора: 178°  \nРазъёмы: HDMI, VGA (D-Sub)"
+   ],
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Вы хотя бы чуть-чуть расписывайте, не ленитесь\n\nНовый стоит ~8k рублей\n\n"
+    },
+    {
+     "type": "link",
+     "text": "https://www.dns-shop.ru/product/f3103c0e1b163330/monitor-aoc-215-i2281fwh-ips-1920x1080-50m1-4ms-178gor178ver-d-sub-hdmi/"
+    },
+    {
+     "type": "plain",
+     "text": "\n\nМодель: AOC I2281FWH  \nДиагональ: 21,5″  \nМатрица: IPS  \nРазрешение: Full HD (1920×1080)  \nВремя отклика: 4 мс  \nУглы обзора: 178°  \nРазъёмы: HDMI, VGA (D-Sub)"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "❤‍🔥",
+      "recent": [
+       {
+        "from": "Denchik",
+        "from_id": "user1364765400",
+        "date": "2026-12-03T13:55:05"
+       }
+      ]
+     },
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "🙏",
+      "recent": [
+       {
+        "from": "Tyu 🍙",
+        "from_id": "user863901755",
+        "date": "2026-12-03T14:00:10"
+       }
+      ]
+     }
+    ]
+  },
+  {
+   "id": 41269,
+   "type": "message",
+   "date": "2026-12-03T15:00:58",
+   "date_unixtime": "1796299258",
+   "edited": "2026-12-03T16:22:33",
+   "edited_unixtime": "1796304153",
+   "from": "Anton",
+   "from_id": "user2022778718",
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 257281,
+   "width": 1280,
+   "height": 1276,
+   "text": [
+    {
+     "type": "strikethrough",
+     "text": "700 за все или 200 за штуку"
+    }
+   ],
+   "text_entities": [
+    {
+     "type": "strikethrough",
+     "text": "700 за все или 200 за штуку"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 6,
+      "emoji": "🤯",
+      "recent": [
+       {
+        "from": "рита",
+        "from_id": "user558103236",
+        "date": "2026-12-03T23:38:04"
+       },
+       {
+        "from": "Khalil",
+        "from_id": "user5668498051",
+        "date": "2026-12-03T22:16:52"
+       },
+       {
+        "from": "ЦиЯнистый Калий",
+        "from_id": "user271522432",
+        "date": "2026-12-03T16:07:18"
+       }
+      ]
+     }
+    ]
+  },
+  {
+   "id": 41273,
+   "type": "message",
+   "date": "2026-12-03T15:17:27",
+   "date_unixtime": "1796300247",
+   "from": "Тёма",
+   "from_id": "user7595955255",
+   "reply_to_message_id": 41269,
+   "text": "Могу за 500 все забрать",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Могу за 500 все забрать"
+    }
+   ]
+  },
+  {
+   "id": 41274,
+   "type": "message",
+   "date": "2026-12-03T15:18:47",
+   "date_unixtime": "1796300327",
+   "from": "Anton",
+   "from_id": "user2022778718",
+   "text": "а давай",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "а давай"
+    }
+   ]
+  },
+  {
+   "id": 41275,
+   "type": "message",
+   "date": "2026-12-03T15:19:01",
+   "date_unixtime": "1796300341",
+   "from": "Н Круассан",
+   "from_id": "user8955722357",
+   "reply_to_message_id": 41270,
+   "text": "Он до сих пор хорошо работает?",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Он до сих пор хорошо работает?"
+    }
+   ]
+  },
+  {
+   "id": 41276,
+   "type": "message",
+   "date": "2026-12-03T15:22:05",
+   "date_unixtime": "1796300525",
+   "from": "Anton",
+   "from_id": "user2022778718",
+   "reply_to_message_id": 41275,
+   "text": "да, пол года ему",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "да, пол года ему"
+    }
+   ]
+  },
+  {
+   "id": 41277,
+   "type": "message",
+   "date": "2026-12-03T16:15:23",
+   "date_unixtime": "1796303723",
+   "edited": "2026-12-03T16:15:40",
+   "edited_unixtime": "1796303740",
+   "from": "Joseph Sandel",
+   "from_id": "user5059778059",
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 755864,
+   "width": 1440,
+   "height": 2560,
+   "text": "Отдам кресло с дефектом, можно использовать если прислонить к стенке",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Отдам кресло с дефектом, можно использовать если прислонить к стенке"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 10,
+      "emoji": "🤗",
+      "recent": [
+       {
+        "from": "Фам Нгиа 🐣",
+        "from_id": "user5530451925",
+        "date": "2026-12-04T16:59:08"
+       },
+       {
+        "from": "ванюша.",
+        "from_id": "user1122505805",
+        "date": "2026-12-03T18:54:09"
+       },
+       {
+        "from": "Alexandr NSE",
+        "from_id": "user766661634",
+        "date": "2026-12-03T16:51:41"
+       }
+      ]
+     }
+    ]
+  },
+  {
+   "id": 41278,
+   "type": "message",
+   "date": "2026-12-03T16:15:23",
+   "date_unixtime": "1796303723",
+   "from": "Joseph Sandel",
+   "from_id": "user5059778059",
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 523606,
+   "width": 1440,
+   "height": 2560,
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 41279,
+   "type": "message",
+   "date": "2026-12-03T20:26:47",
+   "date_unixtime": "1796318807",
+   "edited": "2026-12-03T20:28:18",
+   "edited_unixtime": "1796318898",
+   "from": "киллр",
+   "from_id": "user1044046868",
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 88017,
+   "width": 960,
+   "height": 1280,
+   "text": "пигмент прямого действия фиолетовый (100 мл). не открыт НИ РАЗУ\n300 рублей (покупал за ~430)",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "пигмент прямого действия фиолетовый (100 мл). не открыт НИ РАЗУ\n300 рублей (покупал за ~430)"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "🤯",
+      "recent": [
+       {
+        "from": "Zve1223",
+        "from_id": "user6100697036",
+        "date": "2026-12-03T20:28:18"
+       }
+      ]
+     }
+    ]
+  },
+  {
+   "id": 41280,
+   "type": "message",
+   "date": "2026-12-03T20:32:16",
+   "date_unixtime": "1796319136",
+   "edited": "2026-12-03T20:39:43",
+   "edited_unixtime": "1796319583",
+   "from": "киллр",
+   "from_id": "user1044046868",
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 208750,
+   "width": 1109,
+   "height": 1277,
+   "text": "обесцвечивающая пудра 2 шт.\nодин пакетик нетронутый, из второго чайная ложка отсыпана\nза 100 рублей каждый (покупал за ~170)",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "обесцвечивающая пудра 2 шт.\nодин пакетик нетронутый, из второго чайная ложка отсыпана\nза 100 рублей каждый (покупал за ~170)"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "🙏",
+      "recent": [
+       {
+        "from": "Zve1223",
+        "from_id": "user6100697036",
+        "date": "2026-12-03T20:39:43"
+       }
+      ]
+     }
+    ]
+  },
+  {
+   "id": 41281,
+   "type": "message",
+   "date": "2026-12-03T21:41:21",
+   "date_unixtime": "1796323281",
+   "from": "K M",
+   "from_id": "user936535365",
+   "text": "Всем привет! Ищу человека, который может распечатать листы",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Всем привет! Ищу человека, который может распечатать листы"
+    }
+   ]
+  },
+  {
+   "id": 41284,
+   "type": "message",
+   "date": "2026-12-03T23:23:46",
+   "date_unixtime": "1796329426",
+   "edited": "2026-12-04T00:15:25",
+   "edited_unixtime": "1796332525",
+   "from": "Sherlock228",
+   "from_id": "user5686477947",
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 208911,
+   "width": 960,
+   "height": 1280,
+   "text": [
+    {
+     "type": "strikethrough",
+     "text": "Отдам бесплатно детали от стула (вдруг каким-то чудом вам они нужны)\nОсталось только 4 болта и сломанная сидушка"
+    }
+   ],
+   "text_entities": [
+    {
+     "type": "strikethrough",
+     "text": "Отдам бесплатно детали от стула (вдруг каким-то чудом вам они нужны)\nОсталось только 4 болта и сломанная сидушка"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 10,
+      "emoji": "🤩",
+      "recent": [
+       {
+        "from": "Karim Nursafin",
+        "from_id": "user821513780",
+        "date": "2026-12-07T02:35:39"
+       },
+       {
+        "from": "KOT",
+        "from_id": "user1132282776",
+        "date": "2026-12-06T02:29:48"
+       },
+       {
+        "from": "Danexa",
+        "from_id": "user987067645",
+        "date": "2026-12-04T21:56:32"
+       }
+      ]
+     },
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "💯"
+     }
+    ]
+  },
+  {
+   "id": 41285,
+   "type": "message",
+   "date": "2026-12-03T23:23:46",
+   "date_unixtime": "1796329426",
+   "from": "Sherlock228",
+   "from_id": "user5686477947",
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 182383,
+   "width": 960,
+   "height": 1280,
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 41286,
+   "type": "message",
+   "date": "2026-12-03T23:23:46",
+   "date_unixtime": "1796329426",
+   "from": "Sherlock228",
+   "from_id": "user5686477947",
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 77770,
+   "width": 1280,
+   "height": 960,
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 41291,
+   "type": "message",
+   "date": "2026-12-04T21:48:06",
+   "date_unixtime": "1796410086",
+   "edited": "2026-12-04T22:57:28",
+   "edited_unixtime": "1796414248",
+   "from": "Мурад",
+   "from_id": "user743905857",
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 172029,
+   "width": 1920,
+   "height": 2560,
+   "text": "Нашёлся наушник в курилке. Сейчас на посту охраны.",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Нашёлся наушник в курилке. Сейчас на посту охраны."
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "❤",
+      "recent": [
+       {
+        "from": "Иван Сдобный",
+        "from_id": "user1187316824",
+        "date": "2026-12-04T22:57:38"
+       }
+      ]
+     }
+    ]
+  },
+  {
+   "id": 41303,
+   "type": "message",
+   "date": "2026-12-07T01:35:44",
+   "date_unixtime": "1796596544",
+   "edited": "2026-12-07T02:04:26",
+   "edited_unixtime": "1796598266",
+   "from": "Faran Ayub",
+   "from_id": "user7280894503",
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 150001,
+   "width": 664,
+   "height": 1280,
+   "text": "",
+   "text_entities": [],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "❤",
+      "recent": [
+       {
+        "from": "Захар",
+        "from_id": "user5678451852",
+        "date": "2026-12-07T02:04:26"
+       }
+      ]
+     }
+    ]
+  },
+  {
+   "id": 41304,
+   "type": "message",
+   "date": "2026-12-07T01:36:47",
+   "date_unixtime": "1796596607",
+   "edited": "2026-12-07T01:56:54",
+   "edited_unixtime": "1796597814",
+   "from": "Faran Ayub",
+   "from_id": "user7280894503",
+   "text": "Всем привет! \n\nПоскольку зима уже на пороге, я решила продать свои книги и романы — возможно, они помогут вам обрести душевное спокойствие. Выбирайте то, что вам по душе, а о цене мы договоримся. Всего у меня 4 очень интересные книги. Фотографии — ниже 🙏",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Всем привет! \n\nПоскольку зима уже на пороге, я решила продать свои книги и романы — возможно, они помогут вам обрести душевное спокойствие. Выбирайте то, что вам по душе, а о цене мы договоримся. Всего у меня 4 очень интересные книги. Фотографии — ниже 🙏"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "🙏",
+      "recent": [
+       {
+        "from": "senya",
+        "from_id": "user5337468897",
+        "date": "2026-12-07T01:56:54"
+       }
+      ]
+     }
+    ]
+  },
+  {
+   "id": 41305,
+   "type": "message",
+   "date": "2026-12-07T10:09:51",
+   "date_unixtime": "1796627391",
+   "edited": "2026-12-07T12:44:59",
+   "edited_unixtime": "1796636699",
+   "from": "?",
+   "from_id": "user589324406",
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 81585,
+   "width": 1280,
+   "height": 960,
+   "text": "Вечер в хату, дорогие! \n\nПродам 3 матраса.\n2 беспружинных:\n\n8 см в высоту - 1500₽\n12 см в высоту - 2000₽\n\n1 пружинный:\n18 см в высоту - 3000₽\n\nВсе обалденно круто втыкаются в общажную шконку. Быдло мимо, торг уместен. Заходите на чефир.\n\nПисать в лс",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Вечер в хату, дорогие! \n\nПродам 3 матраса.\n2 беспружинных:\n\n8 см в высоту - 1500₽\n12 см в высоту - 2000₽\n\n1 пружинный:\n18 см в высоту - 3000₽\n\nВсе обалденно круто втыкаются в общажную шконку. Быдло мимо, торг уместен. Заходите на чефир.\n\nПисать в лс"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 2,
+      "emoji": "❤",
+      "recent": [
+       {
+        "from": "K",
+        "from_id": "user8602926138",
+        "date": "2026-12-07T21:23:18"
+       },
+       {
+        "from": "Yaridze🦆",
+        "from_id": "user898758432",
+        "date": "2026-12-07T20:10:30"
+       }
+      ]
+     },
+     {
+      "type": "emoji",
+      "count": 2,
+      "emoji": "😁",
+      "recent": [
+       {
+        "from": "senya",
+        "from_id": "user5337468897",
+        "date": "2026-12-07T21:06:40"
+       }
+      ]
+     }
+    ]
+  },
+  {
+   "id": 41310,
+   "type": "message",
+   "date": "2026-12-07T21:51:27",
+   "date_unixtime": "1796669487",
+   "edited": "2026-12-07T21:51:33",
+   "edited_unixtime": "1796669493",
+   "from": "Семочка",
+   "from_id": "user1217871809",
+   "reply_to_message_id": 41286,
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 327872,
+   "width": 1080,
+   "height": 1735,
+   "text": "Спасибо за пожертвование стула",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Спасибо за пожертвование стула"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 27,
+      "emoji": "❤",
+      "recent": [
+       {
+        "from": "Тёма",
+        "from_id": "user7595955255",
+        "date": "2026-12-15T01:33:23"
+       },
+       {
+        "from": "Luisa",
+        "from_id": "user2134672709",
+        "date": "2026-12-14T14:34:40"
+       },
+       {
+        "from": "D",
+        "from_id": "user1619199145",
+        "date": "2026-12-11T23:10:07"
+       }
+      ]
+     },
+     {
+      "type": "emoji",
+      "count": 4,
+      "emoji": "🔥"
+     },
+     {
+      "type": "emoji",
+      "count": 2,
+      "emoji": "👍"
+     }
+    ]
+  },
+  {
+   "id": 41311,
+   "type": "message",
+   "date": "2026-12-07T21:55:03",
+   "date_unixtime": "1796669703",
+   "edited": "2026-12-07T21:55:41",
+   "edited_unixtime": "1796669741",
+   "from": "mityaiii",
+   "from_id": "user1079411043",
+   "reply_to_message_id": 41310,
+   "text": "оч круто",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "оч круто"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 4,
+      "emoji": "🥰",
+      "recent": [
+       {
+        "from": "enot",
+        "from_id": "user1101496690",
+        "date": "2026-12-07T23:32:41"
+       },
+       {
+        "from": "Михаил Манжелевский",
+        "from_id": "user971103920",
+        "date": "2026-12-07T22:09:27"
+       }
+      ]
+     },
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "❤",
+      "recent": [
+       {
+        "from": "Неопрятный Алексей",
+        "from_id": "user1470142022",
+        "date": "2026-12-08T00:52:40"
+       }
+      ]
+     },
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "💯"
+     }
+    ]
+  },
+  {
+   "id": 41325,
+   "type": "message",
+   "date": "2026-12-08T02:09:02",
+   "date_unixtime": "1796684942",
+   "edited": "2026-12-08T02:16:47",
+   "edited_unixtime": "1796685407",
+   "from": "Лонг Нгуен",
+   "from_id": "user1614485985",
+   "text": [
+    "📚 ",
+    {
+     "type": "bold",
+     "text": "Печать и сканирование документов для студентов!"
+    },
+    "\n\nВсем привет! 👋\n\nПринимаю заказы на печать и сканирование документов по доступным ценам.\n\n🖨 ",
+    {
+     "type": "bold",
+     "text": "ПЕЧАТЬ:"
+    },
+    "\n- Чёрно-белая и цветная печать\n- Печать лекций, конспектов, учебных материалов\n- Печать файлов PDF и Word\n- Печать с одной или двух сторон\n\n📄 ",
+    {
+     "type": "bold",
+     "text": "СКАНИРОВАНИЕ:"
+    },
+    "\n- Сканирование документов и учебных материалов\n- Сохранение в PDF или JPG\n- Отправка готовых файлов в электронном виде\n\nПо всем вопросам пишите в личные сообщения!"
+   ],
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "📚 "
+    },
+    {
+     "type": "bold",
+     "text": "Печать и сканирование документов для студентов!"
+    },
+    {
+     "type": "plain",
+     "text": "\n\nВсем привет! 👋\n\nПринимаю заказы на печать и сканирование документов по доступным ценам.\n\n🖨 "
+    },
+    {
+     "type": "bold",
+     "text": "ПЕЧАТЬ:"
+    },
+    {
+     "type": "plain",
+     "text": "\n- Чёрно-белая и цветная печать\n- Печать лекций, конспектов, учебных материалов\n- Печать файлов PDF и Word\n- Печать с одной или двух сторон\n\n📄 "
+    },
+    {
+     "type": "bold",
+     "text": "СКАНИРОВАНИЕ:"
+    },
+    {
+     "type": "plain",
+     "text": "\n- Сканирование документов и учебных материалов\n- Сохранение в PDF или JPG\n- Отправка готовых файлов в электронном виде\n\nПо всем вопросам пишите в личные сообщения!"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 6,
+      "emoji": "❤",
+      "recent": [
+       {
+        "from": "Фам Нгиа 🐣",
+        "from_id": "user5530451925",
+        "date": "2026-12-11T21:12:46"
+       },
+       {
+        "from": "Као Шонг Хао",
+        "from_id": "user8985797086",
+        "date": "2026-12-08T21:19:16"
+       }
+      ]
+     },
+     {
+      "type": "emoji",
+      "count": 2,
+      "emoji": "🤨",
+      "recent": [
+       {
+        "from": "Даритос",
+        "from_id": "user1169501761",
+        "date": "2026-12-08T16:30:44"
+       }
+      ]
+     },
+     {
+      "type": "emoji",
+      "count": 2,
+      "emoji": "🤓"
+     },
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "🌭"
+     }
+    ]
+  },
+  {
+   "id": 41333,
+   "type": "message",
+   "date": "2026-12-11T19:17:23",
+   "date_unixtime": "1797005843",
+   "from": "Lev",
+   "from_id": "user7126862196",
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 93962,
+   "width": 960,
+   "height": 1280,
+   "text": "Проводные наушники FiiO JD10 прозрачный 2025 jack 3,5 mm\nЦена : 500 руб.",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Проводные наушники FiiO JD10 прозрачный 2025 jack 3,5 mm\nЦена : 500 руб."
+    }
+   ]
+  },
+  {
+   "id": 41334,
+   "type": "message",
+   "date": "2026-12-11T23:36:57",
+   "date_unixtime": "1797021417",
+   "edited": "2026-12-11T23:40:27",
+   "edited_unixtime": "1797021627",
+   "from": "Nop",
+   "from_id": "user8353161898",
+   "text": [
+    "🛒 ",
+    {
+     "type": "bold",
+     "text": "Покупки в общежитие!"
+    },
+    "\nПомогу с покупками для вас продукты и нужные товары в ближайших магазинах (Дикси, Реал и др.)\n🚪 Доставка до комнаты (по желанию)\n💰 Дешевле экспресс-доставки\nПишите в личные сообщения, договоримся!"
+   ],
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "🛒 "
+    },
+    {
+     "type": "bold",
+     "text": "Покупки в общежитие!"
+    },
+    {
+     "type": "plain",
+     "text": "\nПомогу с покупками для вас продукты и нужные товары в ближайших магазинах (Дикси, Реал и др.)\n🚪 Доставка до комнаты (по желанию)\n💰 Дешевле экспресс-доставки\nПишите в личные сообщения, договоримся!"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 7,
+      "emoji": "🤗",
+      "recent": [
+       {
+        "from": "Михаил",
+        "from_id": "user1363874404",
+        "date": "2026-12-12T05:22:03"
+       },
+       {
+        "from": "Tyu 🍙",
+        "from_id": "user863901755",
+        "date": "2026-12-12T01:55:59"
+       }
+      ]
+     },
+     {
+      "type": "emoji",
+      "count": 2,
+      "emoji": "😁"
+     },
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "⚡",
+      "recent": [
+       {
+        "from": "iriska",
+        "from_id": "user316489109",
+        "date": "2026-12-12T04:25:54"
+       }
+      ]
+     }
+    ]
+  },
+  {
+   "id": 41335,
+   "type": "message",
+   "date": "2026-12-12T09:38:43",
+   "date_unixtime": "1797057523",
+   "from": "Ярослав Высоцкий",
+   "from_id": "user915628254",
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 1043749,
+   "width": 1848,
+   "height": 2557,
+   "text": [
+    {
+     "type": "hashtag",
+     "text": "#продам"
+    },
+    "\n\nНастольная игра - детективный квест серии \"Элементарно\": \"Прекрасная дева\".\n\nНе сыгранный, но вскрытый (после открытия оказалось, что такой уже проходили)\n\nЦена: 300 рублей"
+   ],
+   "text_entities": [
+    {
+     "type": "hashtag",
+     "text": "#продам"
+    },
+    {
+     "type": "plain",
+     "text": "\n\nНастольная игра - детективный квест серии \"Элементарно\": \"Прекрасная дева\".\n\nНе сыгранный, но вскрытый (после открытия оказалось, что такой уже проходили)\n\nЦена: 300 рублей"
+    }
+   ]
+  },
+  {
+   "id": 41336,
+   "type": "message",
+   "date": "2026-12-12T15:11:14",
+   "date_unixtime": "1797077474",
+   "edited": "2026-12-12T19:28:42",
+   "edited_unixtime": "1797092922",
+   "from": "Иван Сдобный",
+   "from_id": "user1187316824",
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 163988,
+   "width": 964,
+   "height": 1280,
+   "text": "Продаю вещи в связи с переездом с общаги\n\nТут то что осталось:\nкалькулятор, \nрезиновая лента для фитнеса,\n3 контейнера, \nудлинитель 2 метра\n\nЦены в ЛС предлагайте, все дёшево продаю\n\nСвинья не продается",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Продаю вещи в связи с переездом с общаги\n\nТут то что осталось:\nкалькулятор, \nрезиновая лента для фитнеса,\n3 контейнера, \nудлинитель 2 метра\n\nЦены в ЛС предлагайте, все дёшево продаю\n\nСвинья не продается"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 9,
+      "emoji": "😭",
+      "recent": [
+       {
+        "from": "Egor Mozzhukhin",
+        "from_id": "user927819533",
+        "date": "2026-12-14T10:16:31"
+       },
+       {
+        "from": "Forniga",
+        "from_id": "user1076426533",
+        "date": "2026-12-13T16:30:20"
+       }
+      ]
+     },
+     {
+      "type": "custom_emoji",
+      "count": 5,
+      "document_id": "",
+      "recent": [
+       {
+        "from": "Bagdan 🇧🇾",
+        "from_id": "user917977382",
+        "date": "2026-12-13T02:06:52"
+       }
+      ]
+     }
+    ]
+  },
+  {
+   "id": 41337,
+   "type": "message",
+   "date": "2026-12-12T15:11:14",
+   "date_unixtime": "1797077474",
+   "from": "Иван Сдобный",
+   "from_id": "user1187316824",
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 208895,
+   "width": 1280,
+   "height": 964,
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 41338,
+   "type": "message",
+   "date": "2026-12-12T15:59:40",
+   "date_unixtime": "1797080380",
+   "edited": "2026-12-14T14:22:40",
+   "edited_unixtime": "1797247360",
+   "from": "Иван Сдобный",
+   "from_id": "user1187316824",
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 201539,
+   "width": 1280,
+   "height": 964,
+   "text": "Продажа посуды\n\nТо что осталось:\nДоска,\nЛопатка,\nСковорода с тефлоновым покрытием немного поцарапанным,\n универсальная крышка для сковородки,\n2 маленькие миски\nЛожка, вилка,\n2 подставки под горячее,\n\nЦены в ЛС предлагайте, все дёшево продаю",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Продажа посуды\n\nТо что осталось:\nДоска,\nЛопатка,\nСковорода с тефлоновым покрытием немного поцарапанным,\n универсальная крышка для сковородки,\n2 маленькие миски\nЛожка, вилка,\n2 подставки под горячее,\n\nЦены в ЛС предлагайте, все дёшево продаю"
+    }
+   ]
+  },
+  {
+   "id": 41339,
+   "type": "message",
+   "date": "2026-12-12T15:59:41",
+   "date_unixtime": "1797080381",
+   "from": "Иван Сдобный",
+   "from_id": "user1187316824",
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 163760,
+   "width": 1280,
+   "height": 964,
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 41346,
+   "type": "message",
+   "date": "2026-12-13T19:38:53",
+   "date_unixtime": "1797179933",
+   "from": "Элвис Харка",
+   "from_id": "user583786440",
+   "text": "Продаю матрас, 3000р если сегодня 2000р. Для просмотра матраса можно в 1205-2",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Продаю матрас, 3000р если сегодня 2000р. Для просмотра матраса можно в 1205-2"
+    }
+   ]
+  },
+  {
+   "id": 41347,
+   "type": "message",
+   "date": "2026-12-13T23:17:56",
+   "date_unixtime": "1797193076",
+   "from": "Полина",
+   "from_id": "user1423469449",
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 156368,
+   "width": 838,
+   "height": 1280,
+   "text": "Две швабры и гладильная доска бесплатно. Гладильная доска сломана, но можт ее можно починить",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Две швабры и гладильная доска бесплатно. Гладильная доска сломана, но можт ее можно починить"
+    }
+   ]
+  },
+  {
+   "id": 41354,
+   "type": "message",
+   "date": "2026-12-14T13:41:33",
+   "date_unixtime": "1797244893",
+   "from": "Дестини",
+   "from_id": "user5858636682",
+   "text": "Куплю M2 air",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Куплю M2 air"
+    }
+   ]
+  },
+  {
+   "id": 41356,
+   "type": "message",
+   "date": "2026-12-14T15:56:54",
+   "date_unixtime": "1797253014",
+   "edited": "2026-12-14T17:17:59",
+   "edited_unixtime": "1797257879",
+   "from": "Hasan Dabbas",
+   "from_id": "user938607954",
+   "text": "Куплю игровой ноутбук тысяч за 50000р",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Куплю игровой ноутбук тысяч за 50000р"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 2,
+      "emoji": "😁",
+      "recent": [
+       {
+        "from": "Telecaster",
+        "from_id": "user1848614987",
+        "date": "2026-12-14T19:56:40"
+       }
+      ]
+     },
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "🔥",
+      "recent": [
+       {
+        "from": "Али Хаммад",
+        "from_id": "user8114161997",
+        "date": "2026-12-15T11:09:33"
+       }
+      ]
+     },
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "👨‍💻",
+      "recent": [
+       {
+        "from": "El Jason",
+        "from_id": "user6980847265",
+        "date": "2026-12-14T20:40:39"
+       }
+      ]
+     }
+    ]
+  },
+  {
+   "id": 41357,
+   "type": "message",
+   "date": "2026-12-14T20:49:08",
+   "date_unixtime": "1797270548",
+   "edited": "2026-12-14T22:35:21",
+   "edited_unixtime": "1797276921",
+   "from": "Tyu 🍙",
+   "from_id": "user863901755",
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 418297,
+   "width": 1441,
+   "height": 2560,
+   "text": "Продам 10 пиздатейших вишневых чапманов из дюти фри по 250р за пачку, писать в лс",
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Продам 10 пиздатейших вишневых чапманов из дюти фри по 250р за пачку, писать в лс"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "🤯",
+      "recent": [
+       {
+        "from": "I/ig Ør NSE",
+        "from_id": "user741818044",
+        "date": "2026-12-14T23:13:15"
+       }
+      ]
+     }
+    ]
+  }
+ ]
+}
