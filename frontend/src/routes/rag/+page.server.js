@@ -1,0 +1,7 @@
+﻿import { error, redirect } from '@sveltejs/kit';
+
+export function load({ locals }) {
+    if (locals.authError) error(503, locals.authError);
+    if (!locals.user) redirect(303, '/login');
+    if (locals.user.role !== 'ADMIN') error(403, 'Нет доступа');
+}
